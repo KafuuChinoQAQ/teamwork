@@ -1,0 +1,112 @@
+package com.ximalaya.ting.android.opensdk.model.token;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class AccessToken implements Parcelable {
+    public static final Parcelable.Creator<AccessToken> CREATOR = new Parcelable.Creator<AccessToken>() { // from class: com.ximalaya.ting.android.opensdk.model.token.AccessToken.1
+        /* JADX WARN: Can't rename method to resolve collision */
+        @Override // android.os.Parcelable.Creator
+        public AccessToken createFromParcel(Parcel parcel) {
+            AccessToken accessToken = new AccessToken();
+            accessToken.readFromParcel(parcel);
+            return accessToken;
+        }
+
+        /* JADX WARN: Can't rename method to resolve collision */
+        @Override // android.os.Parcelable.Creator
+        public AccessToken[] newArray(int i) {
+            return new AccessToken[i];
+        }
+    };
+    private String mAccessToken;
+    private long mExpire;
+    private long mLastGetTime;
+    private String mRefreshToken;
+    private String mThirdToken;
+    private String mThirdUid;
+    private String mUid;
+
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
+    public String getThirdUid() {
+        return this.mThirdUid;
+    }
+
+    public void setThirdUid(String str) {
+        this.mThirdUid = str;
+    }
+
+    public String getThirdToken() {
+        return this.mThirdToken;
+    }
+
+    public void setThirdToken(String str) {
+        this.mThirdToken = str;
+    }
+
+    public String getAccessToken() {
+        return this.mAccessToken;
+    }
+
+    public void setAccessToken(String str) {
+        this.mAccessToken = str;
+    }
+
+    public long getExpire() {
+        return this.mExpire;
+    }
+
+    public void setExpire(long j) {
+        this.mExpire = j;
+    }
+
+    public String getUid() {
+        return this.mUid;
+    }
+
+    public void setUid(String str) {
+        this.mUid = str;
+    }
+
+    public long getLastGetTime() {
+        return this.mLastGetTime;
+    }
+
+    public void setLastGetTime(long j) {
+        this.mLastGetTime = j;
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i) {
+        parcel.writeString(this.mAccessToken);
+        parcel.writeLong(this.mExpire);
+        parcel.writeString(this.mUid);
+        parcel.writeLong(this.mLastGetTime);
+        parcel.writeString(this.mRefreshToken);
+        parcel.writeString(this.mThirdUid);
+        parcel.writeString(this.mThirdToken);
+    }
+
+    public void readFromParcel(Parcel parcel) {
+        this.mAccessToken = parcel.readString();
+        this.mExpire = parcel.readLong();
+        this.mUid = parcel.readString();
+        this.mLastGetTime = parcel.readLong();
+        this.mRefreshToken = parcel.readString();
+        this.mThirdUid = parcel.readString();
+        this.mThirdToken = parcel.readString();
+    }
+
+    public String getRefreshToken() {
+        return this.mRefreshToken;
+    }
+
+    public void setRefreshToken(String str) {
+        this.mRefreshToken = str;
+    }
+}

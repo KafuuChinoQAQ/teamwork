@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Eiti į pagrindinį puslapį</string>
+    <string name="b">Eiti į viršų</string>
+    <string name="c">Daugiau parinkčių</string>
+    <string name="d">Atlikta</string>
+    <string name="e">Peržiūrėti viską</string>
+    <string name="f">Pasirinkti programą</string>
+    <string name="g">IŠJUNGTA</string>
+    <string name="h">ĮJUNGTI</string>
+    <string name="u">Ieškoti...</string>
+    <string name="v">Išvalyti užklausą</string>
+    <string name="w">Paieškos užklausa</string>
+    <string name="x">Paieška</string>
+    <string name="y">Pateikti užklausą</string>
+    <string name="z">Paieška balsu</string>
+    <string name="a0">Bendrinti naudojant</string>
+    <string name="a1">Bendrinti naudojant programą „%s“</string>
+    <string name="a2">Sutraukti</string>
+    <string name="hr">Paieška</string>
+    <string name="i7">999+</string>
+</resources>

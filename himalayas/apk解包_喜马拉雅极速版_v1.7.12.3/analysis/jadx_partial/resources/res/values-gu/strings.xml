@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">હોમ પર નેવિગેટ કરો</string>
+    <string name="b">ઉપર નેવિગેટ કરો</string>
+    <string name="c">વધુ વિકલ્પો</string>
+    <string name="d">થઈ ગયું</string>
+    <string name="e">બધું જુઓ</string>
+    <string name="f">એક ઍપ્લિકેશન પસંદ કરો</string>
+    <string name="g">બંધ</string>
+    <string name="h">ચાલુ</string>
+    <string name="u">શોધો…</string>
+    <string name="v">ક્વેરી સાફ કરો</string>
+    <string name="w">શોધ ક્વેરી</string>
+    <string name="x">શોધો</string>
+    <string name="y">ક્વેરી સબમિટ કરો</string>
+    <string name="z">વૉઇસ શોધ</string>
+    <string name="a0">આની સાથે શેર કરો</string>
+    <string name="a1">%sની સાથે શેર કરો</string>
+    <string name="a2">સંકુચિત કરો</string>
+    <string name="hr">શોધો</string>
+    <string name="i7">999+</string>
+</resources>

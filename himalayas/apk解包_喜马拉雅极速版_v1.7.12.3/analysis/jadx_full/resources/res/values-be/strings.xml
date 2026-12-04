@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Перайсці на галоўную старонку</string>
+    <string name="b">Перайсці ўверх</string>
+    <string name="c">Дадатковыя параметры</string>
+    <string name="d">Гатова</string>
+    <string name="e">Прагледзець усё</string>
+    <string name="f">Выбраць праграму</string>
+    <string name="g">ВЫКЛ.</string>
+    <string name="h">УКЛ.</string>
+    <string name="u">Пошук...</string>
+    <string name="v">Выдалiць запыт</string>
+    <string name="w">Запыт на пошук</string>
+    <string name="x">Пошук</string>
+    <string name="y">Адправіць запыт</string>
+    <string name="z">Галасавы пошук</string>
+    <string name="a0">Абагуліць з</string>
+    <string name="a1">Абагуліць праз праграму %s</string>
+    <string name="a2">Згарнуць</string>
+    <string name="hr">Пошук</string>
+    <string name="i7">больш за 999</string>
+</resources>

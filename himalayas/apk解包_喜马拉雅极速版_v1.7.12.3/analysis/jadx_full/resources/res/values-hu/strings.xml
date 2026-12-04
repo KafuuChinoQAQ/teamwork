@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Ugrás a főoldalra</string>
+    <string name="b">Felfelé mozgatás</string>
+    <string name="c">További lehetőségek</string>
+    <string name="d">Kész</string>
+    <string name="e">Összes megtekintése</string>
+    <string name="f">Válasszon ki egy alkalmazást</string>
+    <string name="g">KI</string>
+    <string name="h">BE</string>
+    <string name="u">Keresés…</string>
+    <string name="v">Lekérdezés törlése</string>
+    <string name="w">Keresési lekérdezés</string>
+    <string name="x">Keresés</string>
+    <string name="y">Lekérdezés küldése</string>
+    <string name="z">Hangalapú keresés</string>
+    <string name="a0">Megosztás a következővel:</string>
+    <string name="a1">Megosztás a következő alkalmazással: %s</string>
+    <string name="a2">Összecsukás</string>
+    <string name="hr">Keresés</string>
+    <string name="i7">999+</string>
+</resources>

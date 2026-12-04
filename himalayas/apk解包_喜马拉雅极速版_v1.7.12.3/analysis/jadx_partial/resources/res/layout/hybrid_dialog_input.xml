@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:background="@color/ao"
+    android:padding="5dp"
+    android:layout_width="match_parent"
+    android:layout_height="50dp">
+    <EditText
+        android:textSize="14sp"
+        android:textColor="@color/c5"
+        android:textColorHint="#aaaaaa"
+        android:id="@+id/edit_input"
+        android:background="@drawable/bt"
+        android:padding="6dp"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:singleLine="true"
+        android:layout_toLeftOf="@+id/ok_btn"
+        android:layout_alignParentLeft="true"
+        android:imeOptions="actionDone"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="#fff"
+        android:gravity="center"
+        android:id="@+id/ok_btn"
+        android:background="@drawable/cb"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="10dp"
+        android:text="OK"
+        android:singleLine="true"
+        android:layout_alignParentRight="true"/>
+</RelativeLayout>

@@ -1,0 +1,2134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="a" parent="@android:style/Theme">
+        <item name="android:windowBackground">@color/bx</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowEnterAnimation">@anim/ak</item>
+        <item name="android:windowExitAnimation">@anim/am</item>
+    </style>
+    <style name="b" parent="@android:style/Theme">
+        <item name="android:windowBackground">@color/bx</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <style name="c" parent="">
+        <item name="android:windowEnterAnimation">@anim/n</item>
+        <item name="android:windowExitAnimation">@anim/m</item>
+    </style>
+    <style name="d" parent="@style/l">
+    </style>
+    <style name="e" parent="@style/m">
+    </style>
+    <style name="f" parent="">
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+        <item name="android:taskOpenEnterAnimation">@null</item>
+        <item name="android:taskOpenExitAnimation">@null</item>
+        <item name="android:taskCloseEnterAnimation">@null</item>
+        <item name="android:taskCloseExitAnimation">@null</item>
+        <item name="android:taskToFrontEnterAnimation">@null</item>
+        <item name="android:taskToFrontExitAnimation">@null</item>
+        <item name="android:taskToBackEnterAnimation">@null</item>
+        <item name="android:taskToBackExitAnimation">@null</item>
+    </style>
+    <style name="g" parent="@style/n">
+    </style>
+    <style name="h" parent="@style/o">
+    </style>
+    <style name="i" parent="@style/p">
+    </style>
+    <style name="j" parent="@style/g">
+        <item name="android:windowEnterAnimation">@anim/q</item>
+        <item name="android:windowExitAnimation">@anim/r</item>
+    </style>
+    <style name="k" parent="@android:style/Theme.Holo.Light">
+    </style>
+    <style name="l" parent="@android:style/Widget">
+        <item name="android:layout">@layout/abc_alert_dialog_material</item>
+        <item name="bn">@dimen/r</item>
+        <item name="l7">@layout/select_dialog_item_material</item>
+        <item name="l8">@layout/abc_select_dialog_material</item>
+        <item name="me">@layout/select_dialog_multichoice_material</item>
+        <item name="pz">@layout/select_dialog_singlechoice_material</item>
+    </style>
+    <style name="m" parent="@style/l">
+    </style>
+    <style name="n" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/d</item>
+        <item name="android:windowExitAnimation">@anim/e</item>
+    </style>
+    <style name="o" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/c</item>
+        <item name="android:windowExitAnimation">@anim/f</item>
+    </style>
+    <style name="p" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/k</item>
+        <item name="android:windowExitAnimation">@anim/l</item>
+    </style>
+    <style name="q" parent="@android:style/Widget">
+        <item name="by">@dimen/bc</item>
+        <item name="bz">@dimen/bb</item>
+        <item name="c0">@dimen/bb</item>
+        <item name="c1">true</item>
+        <item name="c2">false</item>
+    </style>
+    <style name="r" parent="@android:style/Widget">
+        <item name="android:textAppearance">@style/ey</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:scrollHorizontally">true</item>
+    </style>
+    <style name="s" parent="@android:style/Widget">
+        <item name="android:background">@null</item>
+        <item name="android:paddingLeft">?attr/ex</item>
+        <item name="android:paddingTop">@dimen/a_</item>
+        <item name="android:paddingRight">?attr/ex</item>
+    </style>
+    <style name="t" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/at</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textColorHighlight">?android:attr/textColorHighlight</item>
+        <item name="android:textColorHint">?android:attr/textColorHint</item>
+        <item name="android:textColorLink">?android:attr/textColorLink</item>
+    </style>
+    <style name="u" parent="@style/t">
+        <item name="android:textSize">@dimen/at</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="v" parent="@style/t">
+        <item name="android:textSize">@dimen/au</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="w" parent="@style/t">
+        <item name="android:textSize">@dimen/av</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="x" parent="@style/t">
+        <item name="android:textSize">@dimen/aw</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="y" parent="@style/t">
+        <item name="android:textSize">@dimen/ax</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="z" parent="@style/t">
+        <item name="android:textSize">@dimen/ay</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="a0" parent="@style/t">
+        <item name="android:textSize">@dimen/az</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="a1" parent="@style/t">
+        <item name="android:textSize">@dimen/b0</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="a2" parent="@style/t">
+        <item name="android:textSize">@dimen/b1</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="a3" parent="@style/t">
+        <item name="android:textColor">?android:attr/textColorPrimaryInverse</item>
+        <item name="android:textColorHighlight">?android:attr/textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:attr/textColorHintInverse</item>
+        <item name="android:textColorLink">?android:attr/textColorLinkInverse</item>
+    </style>
+    <style name="a4" parent="@style/t">
+        <item name="android:textSize">@dimen/b2</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="a5" parent="@style/a4">
+        <item name="android:textColor">?android:attr/textColorPrimaryInverse</item>
+        <item name="android:textColorHighlight">?android:attr/textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:attr/textColorHintInverse</item>
+        <item name="android:textColorLink">?android:attr/textColorLinkInverse</item>
+    </style>
+    <style name="a6" parent="@style/t">
+        <item name="android:textSize">@dimen/b3</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="a7" parent="@style/a6">
+        <item name="android:textColor">?android:attr/textColorSecondaryInverse</item>
+        <item name="android:textColorHighlight">?android:attr/textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:attr/textColorHintInverse</item>
+        <item name="android:textColorLink">?android:attr/textColorLinkInverse</item>
+    </style>
+    <style name="a8" parent="@style/t">
+        <item name="android:textSize">@dimen/b5</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="a9" parent="">
+        <item name="android:textStyle">0x0</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textColorHint">?android:attr/textColorHint</item>
+    </style>
+    <style name="a_" parent="@style/a9">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="aa" parent="@style/a9">
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="ab" parent="@style/t">
+        <item name="android:textSize">@dimen/b6</item>
+        <item name="android:textColor">?android:attr/textColorTertiary</item>
+    </style>
+    <style name="ac" parent="@style/ab">
+        <item name="android:textColor">?android:attr/textColorTertiaryInverse</item>
+        <item name="android:textColorHighlight">?android:attr/textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:attr/textColorHintInverse</item>
+        <item name="android:textColorLink">?android:attr/textColorLinkInverse</item>
+    </style>
+    <style name="ad" parent="@style/t">
+        <item name="android:textSize">@dimen/b7</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="ae" parent="@style/ad">
+        <item name="android:textColor">?android:attr/textColorPrimaryInverse</item>
+        <item name="android:textColorHighlight">?android:attr/textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:attr/textColorHintInverse</item>
+        <item name="android:textColorLink">?android:attr/textColorLinkInverse</item>
+    </style>
+    <style name="af" parent="@style/t">
+        <item name="android:textSize">@dimen/b9</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="ag" parent="@style/af">
+        <item name="android:textColor">?android:attr/textColorPrimaryInverse</item>
+        <item name="android:textColorHighlight">?android:attr/textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:attr/textColorHintInverse</item>
+        <item name="android:textColorLink">?android:attr/textColorLinkInverse</item>
+    </style>
+    <style name="ah" parent="@style/t">
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="ai" parent="@style/eb">
+        <item name="android:textColor">?attr/p</item>
+        <item name="rh">@bool/c</item>
+    </style>
+    <style name="aj" parent="@style/ew">
+        <item name="android:textSize">@dimen/b8</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="ak" parent="@style/ex">
+        <item name="android:textSize">@dimen/b8</item>
+        <item name="android:textColor">?android:attr/textColorSecondaryInverse</item>
+    </style>
+    <style name="al" parent="@style/ey">
+        <item name="android:textSize">@dimen/b_</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="am" parent="@style/ez">
+        <item name="android:textSize">@dimen/b_</item>
+        <item name="android:textColor">?android:attr/textColorPrimaryInverse</item>
+    </style>
+    <style name="an" parent="@style/f2">
+    </style>
+    <style name="ao" parent="@style/f4">
+    </style>
+    <style name="ap" parent="@style/eb">
+    </style>
+    <style name="aq" parent="@style/ap">
+        <item name="android:textColor">@color/c</item>
+    </style>
+    <style name="ar" parent="@style/ap">
+        <item name="android:textColor">@color/d</item>
+    </style>
+    <style name="as" parent="@style/eb">
+        <item name="android:textColor">?android:attr/textColorPrimaryInverse</item>
+    </style>
+    <style name="at" parent="@android:style/TextAppearance.Small">
+        <item name="android:textColor">?android:attr/textColorPrimaryDisableOnly</item>
+    </style>
+    <style name="au" parent="@style/e9">
+        <item name="android:textSize">@dimen/b4</item>
+        <item name="android:textColor">?attr/du</item>
+    </style>
+    <style name="av" parent="@style/er">
+    </style>
+    <style name="aw" parent="@style/er">
+    </style>
+    <style name="ax" parent="@style/eb">
+    </style>
+    <style name="ay" parent="@style/er">
+    </style>
+    <style name="az" parent="@android:style/TextAppearance.Medium">
+        <item name="android:textColor">?android:attr/textColorPrimaryDisableOnly</item>
+    </style>
+    <style name="b0" parent="@style/f2">
+    </style>
+    <style name="b1" parent="@style/f4">
+    </style>
+    <style name="b2" parent="@style/bn">
+    </style>
+    <style name="b3" parent="">
+        <item name="android:listViewStyle">@style/il</item>
+        <item name="android:windowAnimationStyle">@style/h</item>
+        <item name="android:itemTextAppearance">?android:attr/textAppearanceMedium</item>
+    </style>
+    <style name="b4" parent="@style/bo">
+    </style>
+    <style name="b5" parent="@style/b4">
+        <item name="android:windowMinWidthMajor">@dimen/a7</item>
+        <item name="android:windowMinWidthMinor">@dimen/a8</item>
+    </style>
+    <style name="b6" parent="@style/b4">
+        <item name="t_">@dimen/a1</item>
+        <item name="ta">@dimen/a2</item>
+        <item name="tb">@dimen/a3</item>
+        <item name="tc">@dimen/a4</item>
+    </style>
+    <style name="b7" parent="@style/b4">
+        <item name="android:windowMinWidthMajor">@dimen/a7</item>
+        <item name="android:windowMinWidthMinor">@dimen/a8</item>
+    </style>
+    <style name="b8" parent="@style/g3">
+    </style>
+    <style name="b9" parent="@style/bp">
+    </style>
+    <style name="b_" parent="@style/b9">
+        <item name="c">@style/h1</item>
+        <item name="j">@style/gy</item>
+        <item name="k">@null</item>
+        <item name="e1">@color/ft</item>
+        <item name="e2">@color/fr</item>
+        <item name="l5">@drawable/u</item>
+    </style>
+    <style name="ba" parent="@style/bq">
+    </style>
+    <style name="bb" parent="@style/ba">
+        <item name="android:windowMinWidthMajor">@dimen/a7</item>
+        <item name="android:windowMinWidthMinor">@dimen/a8</item>
+    </style>
+    <style name="bc" parent="@style/ba">
+        <item name="t_">@dimen/a1</item>
+        <item name="ta">@dimen/a2</item>
+        <item name="tb">@dimen/a3</item>
+        <item name="tc">@dimen/a4</item>
+    </style>
+    <style name="bd" parent="@style/ba">
+        <item name="android:windowMinWidthMajor">@dimen/a7</item>
+        <item name="android:windowMinWidthMinor">@dimen/a8</item>
+    </style>
+    <style name="be" parent="@style/gf">
+    </style>
+    <style name="bf" parent="@style/do_res_0x7f1000b2">
+    </style>
+    <style name="bg" parent="@style/bf">
+        <item name="dz">?android:attr/textColorPrimary</item>
+        <item name="po">@style/iv</item>
+    </style>
+    <style name="bh" parent="@style/dp">
+        <item name="android:colorForeground">@color/bf</item>
+        <item name="android:colorBackground">@color/a1</item>
+        <item name="android:textColorPrimary">@color/j</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/h</item>
+        <item name="android:textColorSecondary">@color/p</item>
+        <item name="android:textColorPrimaryInverse">@color/k</item>
+        <item name="android:textColorSecondaryInverse">@color/q</item>
+        <item name="android:textColorHintInverse">@color/f</item>
+        <item name="android:windowBackground">@color/a1</item>
+        <item name="android:textColorHighlight">@color/bv</item>
+        <item name="android:textColorHint">@color/e</item>
+        <item name="android:colorForegroundInverse">@color/bg</item>
+        <item name="android:textColorTertiary">@color/p</item>
+        <item name="android:textColorTertiaryInverse">@color/q</item>
+        <item name="android:colorBackgroundCacheHint">@color/a</item>
+        <item name="dv">@color/z</item>
+        <item name="dw">@color/ab</item>
+        <item name="dy">@color/g4</item>
+        <item name="dz">?android:attr/textColorSecondary</item>
+        <item name="e3">@color/hb</item>
+        <item name="i9">false</item>
+    </style>
+    <style name="bi" parent="@style/bh">
+        <item name="dz">?android:attr/textColorPrimary</item>
+        <item name="po">@style/iv</item>
+    </style>
+    <style name="bj" parent="@style/br">
+    </style>
+    <style name="bk" parent="@style/bj">
+        <item name="android:windowMinWidthMajor">@dimen/a7</item>
+        <item name="android:windowMinWidthMinor">@dimen/a8</item>
+    </style>
+    <style name="bl" parent="@style/dq">
+        <item name="android:colorForeground">@color/bg</item>
+        <item name="android:colorBackground">@color/a2</item>
+        <item name="android:textColorPrimary">@color/k</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/i</item>
+        <item name="android:textColorSecondary">@color/q</item>
+        <item name="android:textColorPrimaryInverse">@color/j</item>
+        <item name="android:textColorSecondaryInverse">@color/p</item>
+        <item name="android:textColorHintInverse">@color/e</item>
+        <item name="android:windowBackground">@color/a2</item>
+        <item name="android:textColorHighlight">@color/bw</item>
+        <item name="android:textColorHint">@color/f</item>
+        <item name="android:colorForegroundInverse">@color/bf</item>
+        <item name="android:textColorTertiary">@color/q</item>
+        <item name="android:textColorTertiaryInverse">@color/p</item>
+        <item name="android:textColorPrimaryInverseDisableOnly">@color/h</item>
+        <item name="android:colorBackgroundCacheHint">@color/b</item>
+        <item name="dv">@color/a0</item>
+        <item name="dw">@color/ac</item>
+        <item name="dy">@color/g5</item>
+        <item name="dz">?android:attr/textColorSecondary</item>
+        <item name="e3">@color/hc</item>
+        <item name="i9">true</item>
+    </style>
+    <style name="bm" parent="@android:style/Widget">
+        <item name="android:background">?attr/e1</item>
+    </style>
+    <style name="bn" parent="@style/dm">
+        <item name="android:panelBackground">@android:color/transparent</item>
+        <item name="android:dropDownListViewStyle">@style/ik</item>
+        <item name="android:dropDownItemStyle">@style/ht</item>
+        <item name="android:spinnerItemStyle">@style/j2</item>
+        <item name="android:textAppearanceButton">@style/f_</item>
+        <item name="a">?attr/f4</item>
+        <item name="b">?attr/ps</item>
+        <item name="c">@null</item>
+        <item name="d">@dimen/c</item>
+        <item name="e">?attr/f</item>
+        <item name="f">@style/h8</item>
+        <item name="g">@style/h9</item>
+        <item name="h">@style/ha</item>
+        <item name="i">@style/h_</item>
+        <item name="j">@style/gw</item>
+        <item name="k">@null</item>
+        <item name="l">@style/hb</item>
+        <item name="m">@style/j0</item>
+        <item name="o">@style/f1</item>
+        <item name="p">?android:attr/textColorPrimaryDisableOnly</item>
+        <item name="q">@drawable/g</item>
+        <item name="r">@style/hc</item>
+        <item name="s">@drawable/j</item>
+        <item name="t">@drawable/jz</item>
+        <item name="u">@drawable/k0</item>
+        <item name="w">@drawable/k1</item>
+        <item name="y">@drawable/k2</item>
+        <item name="z">@drawable/k3</item>
+        <item name="a0">?attr/e2</item>
+        <item name="a1">@style/he</item>
+        <item name="a3">@style/hd</item>
+        <item name="a4">@style/in</item>
+        <item name="a7">@style/hf</item>
+        <item name="a9">false</item>
+        <item name="a_">@style/d</item>
+        <item name="aa">@style/h0</item>
+        <item name="al">@style/hg</item>
+        <item name="be">@style/hi</item>
+        <item name="bh">@style/hk</item>
+        <item name="bi">?attr/bh</item>
+        <item name="bj">?attr/bh</item>
+        <item name="bk">?attr/bh</item>
+        <item name="bl">@style/hn</item>
+        <item name="bp">@style/hh</item>
+        <item name="bq">@style/hm</item>
+        <item name="c6">@style/hp</item>
+        <item name="du">@color/x</item>
+        <item name="dv">@color/z</item>
+        <item name="dw">@color/ab</item>
+        <item name="dx">?attr/du</item>
+        <item name="dy">@color/g4</item>
+        <item name="dz">?android:attr/textColorSecondary</item>
+        <item name="e0">@color/be</item>
+        <item name="e1">@color/ft</item>
+        <item name="e2">@color/fr</item>
+        <item name="e3">@color/hb</item>
+        <item name="ek">?attr/ps</item>
+        <item name="ex">@dimen/a9</item>
+        <item name="ey">@style/gz</item>
+        <item name="f2">@drawable/k_</item>
+        <item name="f4">@drawable/k_</item>
+        <item name="f_">@style/hs</item>
+        <item name="fa">?android:attr/dropDownListViewStyle</item>
+        <item name="fc">?attr/lc</item>
+        <item name="fe">@drawable/i</item>
+        <item name="ff">?android:attr/textColorPrimary</item>
+        <item name="fg">@style/hu</item>
+        <item name="hp">@drawable/j</item>
+        <item name="hw">@style/hv</item>
+        <item name="i9">false</item>
+        <item name="l5">@drawable/u</item>
+        <item name="l6">@null</item>
+        <item name="l9">@style/ih</item>
+        <item name="l_">@style/ii</item>
+        <item name="la">64dp</item>
+        <item name="lb">80dp</item>
+        <item name="lc">48dp</item>
+        <item name="ld">@dimen/ak</item>
+        <item name="le">@dimen/ak</item>
+        <item name="mt">@drawable/kg</item>
+        <item name="mu">@style/g4</item>
+        <item name="mv">@dimen/al</item>
+        <item name="n2">@style/im</item>
+        <item name="ot">@style/hq</item>
+        <item name="ov">@style/ir</item>
+        <item name="ow">@style/is</item>
+        <item name="ox">@style/it</item>
+        <item name="po">@style/iu</item>
+        <item name="pq">@style/iw</item>
+        <item name="pr">@drawable/q</item>
+        <item name="ps">?attr/pr</item>
+        <item name="qd">@style/ht</item>
+        <item name="qe">@style/iy</item>
+        <item name="r0">@style/hr</item>
+        <item name="ri">@style/ff</item>
+        <item name="rj">@style/ew</item>
+        <item name="rk">@style/e_</item>
+        <item name="rl">@style/ew</item>
+        <item name="rm">@style/fe</item>
+        <item name="rn">@style/es</item>
+        <item name="ro">@style/et</item>
+        <item name="rp">@style/fg</item>
+        <item name="rr">@color/j</item>
+        <item name="rt">@color/l</item>
+        <item name="sj">@style/j4</item>
+        <item name="sk">@style/j3</item>
+        <item name="sl">@color/bg</item>
+        <item name="sm">@drawable/ja</item>
+        <item name="sy">android.support.v7.app.AppCompatViewInflater</item>
+        <item name="t7">true</item>
+        <item name="t8">false</item>
+        <item name="t9">false</item>
+        <item name="t_">@null</item>
+        <item name="ta">@null</item>
+        <item name="tb">@null</item>
+        <item name="tc">@null</item>
+        <item name="tf">false</item>
+    </style>
+    <style name="bo" parent="@style/b2">
+        <item name="android:colorBackground">?attr/dv</item>
+        <item name="android:windowBackground">@drawable/h</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/ds</item>
+        <item name="android:windowTitleBackgroundStyle">@style/s</item>
+        <item name="android:windowAnimationStyle">@style/g</item>
+        <item name="android:listDivider">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowSoftInputMode">0x20</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:borderlessButtonStyle">@style/hi</item>
+        <item name="android:buttonBarStyle">@style/ho</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="ld">24dp</item>
+        <item name="le">24dp</item>
+        <item name="t7">false</item>
+        <item name="t9">true</item>
+    </style>
+    <style name="bp" parent="@style/dn">
+        <item name="android:panelBackground">@android:color/transparent</item>
+        <item name="android:dropDownListViewStyle">@style/ik</item>
+        <item name="android:dropDownItemStyle">@style/ht</item>
+        <item name="android:spinnerItemStyle">@style/j2</item>
+        <item name="android:textAppearanceButton">@style/f_</item>
+        <item name="a">?attr/f4</item>
+        <item name="b">?attr/ps</item>
+        <item name="c">@null</item>
+        <item name="d">@dimen/c</item>
+        <item name="e">?attr/f</item>
+        <item name="f">@style/hx</item>
+        <item name="g">@style/hz</item>
+        <item name="h">@style/i3</item>
+        <item name="i">@style/i1</item>
+        <item name="j">@style/gw</item>
+        <item name="k">@null</item>
+        <item name="l">@style/i5</item>
+        <item name="m">@style/ig</item>
+        <item name="o">@style/f1</item>
+        <item name="p">?android:attr/textColorPrimaryDisableOnly</item>
+        <item name="q">@drawable/g</item>
+        <item name="r">@style/hc</item>
+        <item name="s">@drawable/j</item>
+        <item name="t">@drawable/jz</item>
+        <item name="u">@drawable/k0</item>
+        <item name="w">@drawable/k1</item>
+        <item name="y">@drawable/k2</item>
+        <item name="z">@drawable/k3</item>
+        <item name="a0">?attr/e2</item>
+        <item name="a1">@style/he</item>
+        <item name="a3">@style/i7</item>
+        <item name="a4">@style/ie</item>
+        <item name="a7">@style/hf</item>
+        <item name="a9">false</item>
+        <item name="a_">@style/e</item>
+        <item name="aa">@style/h0</item>
+        <item name="al">@style/hg</item>
+        <item name="be">@style/hi</item>
+        <item name="bh">@style/hk</item>
+        <item name="bi">?attr/bh</item>
+        <item name="bj">?attr/bh</item>
+        <item name="bk">?attr/bh</item>
+        <item name="bl">@style/hn</item>
+        <item name="bp">@style/hh</item>
+        <item name="bq">@style/hm</item>
+        <item name="c6">@style/hp</item>
+        <item name="du">@color/y</item>
+        <item name="dv">@color/a0</item>
+        <item name="dw">@color/ac</item>
+        <item name="dx">?attr/du</item>
+        <item name="dy">@color/g5</item>
+        <item name="dz">?android:attr/textColorSecondary</item>
+        <item name="e0">@color/be</item>
+        <item name="e1">@color/fu</item>
+        <item name="e2">@color/fs</item>
+        <item name="e3">@color/hc</item>
+        <item name="ek">?attr/ps</item>
+        <item name="ex">@dimen/a9</item>
+        <item name="ey">@style/gz</item>
+        <item name="f2">@drawable/k_</item>
+        <item name="f4">@drawable/k_</item>
+        <item name="f_">@style/hs</item>
+        <item name="fa">?android:attr/dropDownListViewStyle</item>
+        <item name="fc">?attr/lc</item>
+        <item name="fe">@drawable/i</item>
+        <item name="ff">?android:attr/textColorPrimary</item>
+        <item name="fg">@style/hu</item>
+        <item name="hp">@drawable/j</item>
+        <item name="hw">@style/hv</item>
+        <item name="i9">true</item>
+        <item name="l5">@drawable/v</item>
+        <item name="l6">@null</item>
+        <item name="l9">@style/ih</item>
+        <item name="l_">@style/ii</item>
+        <item name="la">64dp</item>
+        <item name="lb">80dp</item>
+        <item name="lc">48dp</item>
+        <item name="ld">@dimen/ak</item>
+        <item name="le">@dimen/ak</item>
+        <item name="mt">@drawable/kg</item>
+        <item name="mu">@style/g4</item>
+        <item name="mv">@dimen/al</item>
+        <item name="n2">@style/id</item>
+        <item name="ot">@style/hq</item>
+        <item name="ov">@style/ir</item>
+        <item name="ow">@style/is</item>
+        <item name="ox">@style/it</item>
+        <item name="po">@style/if_res_0x7f100166</item>
+        <item name="pq">@style/iw</item>
+        <item name="pr">@drawable/r</item>
+        <item name="ps">?attr/pr</item>
+        <item name="qd">@style/ht</item>
+        <item name="qe">@style/iy</item>
+        <item name="r0">@style/hr</item>
+        <item name="ri">@style/en</item>
+        <item name="rj">@style/ew</item>
+        <item name="rk">@style/e_</item>
+        <item name="rl">@style/ew</item>
+        <item name="rm">@style/fe</item>
+        <item name="rn">@style/es</item>
+        <item name="ro">@style/et</item>
+        <item name="rp">@style/eo</item>
+        <item name="rr">@color/k</item>
+        <item name="rt">@color/l</item>
+        <item name="sj">@style/j4</item>
+        <item name="sk">@style/j3</item>
+        <item name="sl">@color/bf</item>
+        <item name="sm">@drawable/j_</item>
+        <item name="sy">android.support.v7.app.AppCompatViewInflater</item>
+        <item name="t7">true</item>
+        <item name="t8">false</item>
+        <item name="t9">false</item>
+        <item name="t_">@null</item>
+        <item name="ta">@null</item>
+        <item name="tb">@null</item>
+        <item name="tc">@null</item>
+        <item name="tf">false</item>
+    </style>
+    <style name="bq" parent="@style/b9">
+        <item name="android:colorBackground">?attr/dv</item>
+        <item name="android:windowBackground">@drawable/h</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/ds</item>
+        <item name="android:windowTitleBackgroundStyle">@style/s</item>
+        <item name="android:windowAnimationStyle">@style/g</item>
+        <item name="android:listDivider">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowSoftInputMode">0x20</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:borderlessButtonStyle">@style/hi</item>
+        <item name="android:buttonBarStyle">@style/ho</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="ld">24dp</item>
+        <item name="le">24dp</item>
+        <item name="t7">false</item>
+        <item name="t9">true</item>
+    </style>
+    <style name="br" parent="@style/bf">
+        <item name="android:colorBackground">?attr/dv</item>
+        <item name="android:windowBackground">@drawable/h</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/ds</item>
+        <item name="android:windowTitleBackgroundStyle">@style/s</item>
+        <item name="android:windowAnimationStyle">@style/g</item>
+        <item name="android:listDivider">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowSoftInputMode">0x20</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:borderlessButtonStyle">@style/hi</item>
+        <item name="android:buttonBarStyle">@style/ho</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="ld">24dp</item>
+        <item name="le">24dp</item>
+        <item name="t7">false</item>
+        <item name="t9">true</item>
+        <item name="t_">@null</item>
+        <item name="ta">@null</item>
+        <item name="tb">@null</item>
+        <item name="tc">@null</item>
+    </style>
+    <style name="bs" parent="@android:style/Widget.AutoCompleteTextView">
+        <item name="android:textAppearance">?android:attr/textAppearanceMediumInverse</item>
+        <item name="android:textColor">?attr/ff</item>
+        <item name="android:background">?attr/fe</item>
+        <item name="android:dropDownSelector">?attr/l5</item>
+        <item name="android:popupBackground">@drawable/kh</item>
+        <item name="android:textCursorDrawable">@drawable/a5</item>
+    </style>
+    <style name="bt" parent="@android:style/Widget.EditText">
+        <item name="android:textAppearance">?android:attr/textAppearanceMediumInverse</item>
+        <item name="android:textColor">?attr/ff</item>
+        <item name="android:background">?attr/fe</item>
+        <item name="android:textCursorDrawable">@drawable/a5</item>
+    </style>
+    <style name="bu" parent="@android:style/Widget">
+        <item name="android:paddingLeft">@dimen/e</item>
+        <item name="android:paddingRight">@dimen/d</item>
+        <item name="android:minHeight">?attr/d</item>
+        <item name="bm">top</item>
+        <item name="do_res_0x7f0400a2">@string/a2</item>
+        <item name="dp">?attr/hp</item>
+        <item name="ec">16dp</item>
+        <item name="ed">@dimen/b</item>
+        <item name="ma">@dimen/c</item>
+        <item name="qu">@style/g1</item>
+        <item name="s9">4dp</item>
+        <item name="sf">@style/g2</item>
+    </style>
+    <style name="bv" parent="">
+        <item name="android:gravity">0x10</item>
+        <item name="l">@style/hb</item>
+        <item name="a3">@style/hd</item>
+        <item name="au">@null</item>
+        <item name="av">@null</item>
+        <item name="aw">@null</item>
+        <item name="e9">@dimen/a</item>
+        <item name="ec">@dimen/a</item>
+        <item name="ed">@dimen/b</item>
+        <item name="ez">showTitle</item>
+        <item name="f0">?attr/f4</item>
+        <item name="fh">@dimen/f</item>
+        <item name="hj">?attr/d</item>
+        <item name="n3">?attr/c</item>
+        <item name="qw">@style/f2</item>
+        <item name="sh">@style/f4</item>
+    </style>
+    <style name="bw" parent="@style/bv">
+        <item name="au">?attr/e1</item>
+        <item name="av">?attr/e1</item>
+        <item name="aw">?attr/e1</item>
+    </style>
+    <style name="bx" parent="">
+        <item name="f0">?attr/a</item>
+        <item name="f3">8dp</item>
+        <item name="pw">middle</item>
+    </style>
+    <style name="by" parent="">
+        <item name="android:textAppearance">@style/ep</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:ellipsize">4</item>
+        <item name="android:maxWidth">180dp</item>
+        <item name="android:maxLines">2</item>
+        <item name="rh">true</item>
+    </style>
+    <style name="bz" parent="">
+        <item name="android:gravity">0x1</item>
+        <item name="android:background">@drawable/a4</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:minWidth">80dp</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    <style name="c0" parent="@style/e4">
+        <item name="android:gravity">0x11</item>
+        <item name="android:background">?attr/b</item>
+        <item name="android:scaleType">5</item>
+        <item name="android:minWidth">@dimen/o</item>
+        <item name="android:minHeight">@dimen/n</item>
+        <item name="android:maxLines">2</item>
+        <item name="rh">@bool/c</item>
+    </style>
+    <style name="c1" parent="@style/c0">
+        <item name="android:background">?attr/ek</item>
+        <item name="android:minWidth">56dp</item>
+    </style>
+    <style name="c2" parent="@style/e5">
+        <item name="android:background">?attr/b</item>
+        <item name="android:minWidth">@dimen/p</item>
+        <item name="android:minHeight">@dimen/n</item>
+        <item name="android:contentDescription">@string/c</item>
+        <item name="qg">@drawable/n</item>
+    </style>
+    <style name="c3" parent="">
+        <item name="au">?attr/q</item>
+        <item name="av">?attr/a0</item>
+        <item name="ca">@layout/abc_action_mode_close_item_material</item>
+        <item name="hj">?attr/d</item>
+        <item name="qw">@style/f6</item>
+        <item name="sh">@style/f8</item>
+    </style>
+    <style name="c4" parent="">
+        <item name="android:gravity">0x11</item>
+        <item name="android:background">@drawable/jq</item>
+        <item name="f0">?attr/f4</item>
+        <item name="f3">6dp</item>
+        <item name="pw">middle</item>
+    </style>
+    <style name="c5" parent="@style/bs">
+    </style>
+    <style name="c6" parent="@android:style/Widget">
+        <item name="android:textAppearance">?android:attr/textAppearanceButton</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:background">@drawable/d</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:minWidth">88dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="c7" parent="@style/c6">
+        <item name="android:background">@drawable/a</item>
+    </style>
+    <style name="c8" parent="@style/c7">
+        <item name="android:textAppearance">@style/fa</item>
+    </style>
+    <style name="c9" parent="@style/hj">
+        <item name="android:minWidth">64dp</item>
+        <item name="android:minHeight">@dimen/q</item>
+    </style>
+    <style name="c_" parent="@style/c6">
+        <item name="android:textAppearance">@style/fb</item>
+        <item name="android:background">@drawable/c</item>
+    </style>
+    <style name="ca" parent="@style/c6">
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="cb" parent="@android:style/Widget">
+        <item name="android:background">@null</item>
+    </style>
+    <style name="cc" parent="@style/cb">
+    </style>
+    <style name="cd" parent="@android:style/Widget.CompoundButton.CheckBox">
+        <item name="android:background">?attr/ek</item>
+        <item name="android:button">?android:attr/listChoiceIndicatorMultiple</item>
+    </style>
+    <style name="ce" parent="@android:style/Widget.CompoundButton.RadioButton">
+        <item name="android:background">?attr/ek</item>
+        <item name="android:button">?android:attr/listChoiceIndicatorSingle</item>
+    </style>
+    <style name="cf" parent="@android:style/Widget.CompoundButton">
+        <item name="android:background">?attr/ek</item>
+        <item name="android:textOn">@string/h</item>
+        <item name="android:textOff">@string/g</item>
+        <item name="android:thumb">@drawable/a3</item>
+        <item name="px">false</item>
+        <item name="qz">@dimen/as</item>
+        <item name="r1">@style/fh</item>
+        <item name="sp">@drawable/ko</item>
+    </style>
+    <style name="cg" parent="@style/ch">
+        <item name="az">18dp</item>
+        <item name="f9">24dp</item>
+        <item name="gz">3dp</item>
+    </style>
+    <style name="ch" parent="">
+        <item name="aj">8dp</item>
+        <item name="ak">16dp</item>
+        <item name="dt">?android:attr/textColorSecondary</item>
+        <item name="qc">true</item>
+        <item name="rx">2dp</item>
+    </style>
+    <style name="ci" parent="">
+        <item name="android:textAppearance">@style/fd</item>
+        <item name="android:gravity">0x10</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+    </style>
+    <style name="cj" parent="@style/bt">
+    </style>
+    <style name="ck" parent="@android:style/Widget.ImageButton">
+        <item name="android:background">@drawable/d</item>
+    </style>
+    <style name="cl" parent="@style/bv">
+        <item name="l">@style/i5</item>
+        <item name="a3">@style/i7</item>
+    </style>
+    <style name="cm" parent="@style/cl">
+        <item name="au">?attr/e1</item>
+        <item name="av">?attr/e1</item>
+        <item name="aw">?attr/e1</item>
+    </style>
+    <style name="cn" parent="@style/bx">
+    </style>
+    <style name="co" parent="@style/by">
+    </style>
+    <style name="cp" parent="@style/co">
+        <item name="android:textAppearance">@style/eq</item>
+    </style>
+    <style name="cq" parent="@style/bz">
+        <item name="android:background">@drawable/a4</item>
+    </style>
+    <style name="cr" parent="@style/ii">
+    </style>
+    <style name="cs" parent="@style/cr">
+        <item name="android:dropDownHorizontalOffset">-4dp</item>
+        <item name="mn">true</item>
+    </style>
+    <style name="ct" parent="@android:style/Widget">
+        <item name="qr">@drawable/k</item>
+    </style>
+    <style name="cu" parent="">
+        <item name="android:dropDownSelector">?attr/l5</item>
+        <item name="android:popupBackground">@drawable/kh</item>
+        <item name="android:dropDownWidth">-2</item>
+        <item name="android:dropDownHorizontalOffset">0dp</item>
+        <item name="android:dropDownVerticalOffset">0dp</item>
+    </style>
+    <style name="cv" parent="@android:style/Widget.ListView">
+        <item name="android:listSelector">?attr/l5</item>
+    </style>
+    <style name="cw" parent="@style/cv">
+        <item name="android:divider">@null</item>
+    </style>
+    <style name="cx" parent="@android:style/Widget.ListView.Menu">
+        <item name="android:listSelector">?attr/l5</item>
+        <item name="android:divider">?attr/f2</item>
+    </style>
+    <style name="cy" parent="@style/ii">
+    </style>
+    <style name="cz" parent="@style/cy">
+        <item name="android:dropDownHorizontalOffset">-4dp</item>
+        <item name="mn">true</item>
+    </style>
+    <style name="d0" parent="@android:style/Widget.PopupWindow">
+    </style>
+    <style name="d1" parent="@android:style/Widget.Holo.ProgressBar">
+    </style>
+    <style name="d2" parent="@android:style/Widget.Holo.ProgressBar.Horizontal">
+    </style>
+    <style name="d3" parent="@android:style/Widget.RatingBar">
+        <item name="android:indeterminateDrawable">@drawable/x</item>
+        <item name="android:progressDrawable">@drawable/x</item>
+    </style>
+    <style name="d4" parent="@android:style/Widget.RatingBar">
+        <item name="android:maxHeight">36dp</item>
+        <item name="android:indeterminateDrawable">@drawable/w</item>
+        <item name="android:progressDrawable">@drawable/w</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:thumb">@null</item>
+        <item name="android:isIndicator">true</item>
+    </style>
+    <style name="d5" parent="@android:style/Widget.RatingBar">
+        <item name="android:maxHeight">16dp</item>
+        <item name="android:indeterminateDrawable">@drawable/y</item>
+        <item name="android:progressDrawable">@drawable/y</item>
+        <item name="android:minHeight">16dp</item>
+        <item name="android:thumb">@null</item>
+        <item name="android:isIndicator">true</item>
+    </style>
+    <style name="d6" parent="@android:style/Widget">
+        <item name="c_">@drawable/l</item>
+        <item name="e4">@drawable/jy</item>
+        <item name="h4">@drawable/m</item>
+        <item name="j4">@layout/abc_search_view</item>
+        <item name="or">@drawable/a6</item>
+        <item name="pm">@drawable/o</item>
+        <item name="pn">@drawable/o</item>
+        <item name="qs">@drawable/a6</item>
+        <item name="qx">@layout/abc_search_dropdown_item_icons_2line</item>
+        <item name="sz">@drawable/p</item>
+    </style>
+    <style name="d7" parent="@style/d6">
+        <item name="ew">@string/u</item>
+        <item name="or">@null</item>
+        <item name="pm">@null</item>
+        <item name="qs">@null</item>
+    </style>
+    <style name="d8" parent="@android:style/Widget">
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:focusable">true</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@drawable/a1</item>
+        <item name="android:progressDrawable">@drawable/a1</item>
+        <item name="android:thumb">@drawable/z</item>
+    </style>
+    <style name="d9" parent="@style/d8">
+        <item name="s2">@drawable/a0</item>
+    </style>
+    <style name="d_" parent="@style/dr">
+        <item name="android:gravity">0x800013</item>
+        <item name="android:background">@drawable/kn</item>
+        <item name="android:clickable">true</item>
+        <item name="android:dropDownSelector">?attr/l5</item>
+        <item name="android:popupBackground">@drawable/kh</item>
+        <item name="android:dropDownWidth">-2</item>
+        <item name="android:dropDownHorizontalOffset">0dp</item>
+        <item name="android:dropDownVerticalOffset">0dp</item>
+        <item name="mn">true</item>
+    </style>
+    <style name="da" parent="@style/d_">
+        <item name="android:background">@drawable/a2</item>
+    </style>
+    <style name="db" parent="@android:style/Widget.TextView.SpinnerItem">
+        <item name="android:textAppearance">@style/fi</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+    </style>
+    <style name="dc" parent="@style/bu">
+    </style>
+    <style name="dd" parent="@android:style/Widget">
+        <item name="android:background">?attr/ek</item>
+        <item name="android:scaleType">5</item>
+        <item name="android:minWidth">56dp</item>
+    </style>
+    <style name="de" parent="@style/bm">
+    </style>
+    <style name="df" parent="@android:style/Widget">
+        <item name="r2">?attr/pr</item>
+        <item name="r5">?attr/du</item>
+        <item name="r6">2dp</item>
+        <item name="r7">@dimen/cv</item>
+        <item name="rb">12dp</item>
+        <item name="rc">12dp</item>
+        <item name="re">?android:attr/textColorPrimary</item>
+        <item name="rf">@style/fz</item>
+    </style>
+    <style name="dg" parent="@style/q">
+    </style>
+    <style name="dh" parent="@style/dg">
+        <item name="bx">@color/ad</item>
+    </style>
+    <style name="di" parent="@style/dg">
+        <item name="bx">@color/ae</item>
+    </style>
+    <style name="dj" parent="">
+        <item name="android:windowEnterAnimation">@anim/p</item>
+        <item name="android:windowExitAnimation">@anim/o</item>
+    </style>
+    <style name="dk" parent="@style/gl">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="dl" parent="@style/k">
+        <item name="android:windowBackground">@drawable/a0x</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+    <style name="dm" parent="@android:style/Theme.Holo">
+        <item name="android:colorForeground">@color/bf</item>
+        <item name="android:colorBackground">@color/a1</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="android:disabledAlpha">@dimen/ab</item>
+        <item name="android:textAppearance">@style/e9</item>
+        <item name="android:textAppearanceInverse">@style/ei</item>
+        <item name="android:textColorPrimary">@color/j</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/h</item>
+        <item name="android:textColorSecondary">@color/p</item>
+        <item name="android:textColorPrimaryInverse">@color/k</item>
+        <item name="android:textColorSecondaryInverse">@color/q</item>
+        <item name="android:textColorHintInverse">@color/f</item>
+        <item name="android:textAppearanceLarge">@style/ej</item>
+        <item name="android:textAppearanceMedium">@style/ep</item>
+        <item name="android:textAppearanceSmall">@style/eu</item>
+        <item name="android:textAppearanceLargeInverse">@style/ek</item>
+        <item name="android:textAppearanceMediumInverse">@style/eq</item>
+        <item name="android:textAppearanceSmallInverse">@style/ev</item>
+        <item name="android:windowBackground">@color/a1</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:textColorHighlight">@color/bv</item>
+        <item name="android:textColorHint">@color/e</item>
+        <item name="android:textColorLink">?attr/du</item>
+        <item name="android:colorForegroundInverse">@color/bg</item>
+        <item name="android:textColorTertiary">@color/p</item>
+        <item name="android:textColorTertiaryInverse">@color/q</item>
+        <item name="android:listChoiceIndicatorSingle">@drawable/e</item>
+        <item name="android:listChoiceIndicatorMultiple">@drawable/b</item>
+        <item name="android:colorBackgroundCacheHint">@color/a</item>
+        <item name="android:textSelectHandleLeft">@drawable/kq</item>
+        <item name="android:textSelectHandleRight">@drawable/ku</item>
+        <item name="android:textSelectHandle">@drawable/ks</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:textColorAlertDialogListItem">@color/j</item>
+        <item name="android:actionModeCutDrawable">?attr/u</item>
+        <item name="android:actionModeCopyDrawable">?attr/t</item>
+        <item name="android:actionModePasteDrawable">?attr/w</item>
+        <item name="android:borderlessButtonStyle">?attr/be</item>
+        <item name="android:buttonBarStyle">?attr/bl</item>
+        <item name="android:buttonBarButtonStyle">?attr/bh</item>
+        <item name="android:textColorHighlightInverse">@color/bw</item>
+        <item name="android:textColorLinkInverse">?attr/du</item>
+        <item name="android:actionModeSelectAllDrawable">?attr/y</item>
+        <item name="android:listPreferredItemPaddingLeft">@dimen/ak</item>
+        <item name="android:listPreferredItemPaddingRight">@dimen/ak</item>
+    </style>
+    <style name="dn" parent="@android:style/Theme.Holo.Light">
+        <item name="android:colorForeground">@color/bg</item>
+        <item name="android:colorBackground">@color/a2</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="android:disabledAlpha">@dimen/ac</item>
+        <item name="android:textAppearance">@style/e9</item>
+        <item name="android:textAppearanceInverse">@style/ei</item>
+        <item name="android:textColorPrimary">@color/k</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/i</item>
+        <item name="android:textColorSecondary">@color/q</item>
+        <item name="android:textColorPrimaryInverse">@color/j</item>
+        <item name="android:textColorSecondaryInverse">@color/p</item>
+        <item name="android:textColorHintInverse">@color/e</item>
+        <item name="android:textAppearanceLarge">@style/ej</item>
+        <item name="android:textAppearanceMedium">@style/ep</item>
+        <item name="android:textAppearanceSmall">@style/eu</item>
+        <item name="android:textAppearanceLargeInverse">@style/ek</item>
+        <item name="android:textAppearanceMediumInverse">@style/eq</item>
+        <item name="android:textAppearanceSmallInverse">@style/ev</item>
+        <item name="android:windowBackground">@color/a2</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:textColorHighlight">@color/bw</item>
+        <item name="android:textColorHint">@color/f</item>
+        <item name="android:textColorLink">?attr/du</item>
+        <item name="android:colorForegroundInverse">@color/bf</item>
+        <item name="android:textColorTertiary">@color/q</item>
+        <item name="android:textColorTertiaryInverse">@color/p</item>
+        <item name="android:listChoiceIndicatorSingle">@drawable/e</item>
+        <item name="android:listChoiceIndicatorMultiple">@drawable/b</item>
+        <item name="android:textColorPrimaryInverseDisableOnly">@color/h</item>
+        <item name="android:colorBackgroundCacheHint">@color/b</item>
+        <item name="android:textSelectHandleLeft">@drawable/kr</item>
+        <item name="android:textSelectHandleRight">@drawable/kv</item>
+        <item name="android:textSelectHandle">@drawable/kt</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:textColorAlertDialogListItem">@color/k</item>
+        <item name="android:actionModeCutDrawable">?attr/u</item>
+        <item name="android:actionModeCopyDrawable">?attr/t</item>
+        <item name="android:actionModePasteDrawable">?attr/w</item>
+        <item name="android:borderlessButtonStyle">?attr/be</item>
+        <item name="android:buttonBarStyle">?attr/bl</item>
+        <item name="android:buttonBarButtonStyle">?attr/bh</item>
+        <item name="android:textColorHighlightInverse">@color/bv</item>
+        <item name="android:textColorLinkInverse">?attr/du</item>
+        <item name="android:actionModeSelectAllDrawable">?attr/y</item>
+        <item name="android:listPreferredItemPaddingLeft">@dimen/ak</item>
+        <item name="android:listPreferredItemPaddingRight">@dimen/ak</item>
+    </style>
+    <style name="do_res_0x7f1000b2" parent="">
+    </style>
+    <style name="dp" parent="@style/do_res_0x7f1000b2">
+        <item name="android:autoCompleteTextViewStyle">@style/hg</item>
+        <item name="android:dropDownItemStyle">@style/ht</item>
+        <item name="b">@drawable/q</item>
+        <item name="m">@style/j0</item>
+        <item name="pr">@drawable/q</item>
+    </style>
+    <style name="dq" parent="@style/do_res_0x7f1000b2">
+        <item name="android:autoCompleteTextViewStyle">@style/i_</item>
+        <item name="android:dropDownItemStyle">@style/ht</item>
+        <item name="b">@drawable/r</item>
+        <item name="m">@style/ig</item>
+        <item name="pr">@drawable/r</item>
+    </style>
+    <style name="dr" parent="@android:style/Widget.Holo.Spinner">
+    </style>
+    <style name="ds" parent="@style/r">
+        <item name="android:textAlignment">5</item>
+    </style>
+    <style name="dt" parent="@android:style/Widget">
+        <item name="android:layout_gravity">0x800013</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+    <style name="du" parent="@android:style/Widget">
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+    <style name="dv" parent="@android:style/Widget">
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+    <style name="dw" parent="@android:style/Widget">
+        <item name="android:layout_marginStart">16dp</item>
+    </style>
+    <style name="dx" parent="@android:style/Widget">
+        <item name="android:textAlignment">5</item>
+        <item name="android:layout_alignParentStart">true</item>
+    </style>
+    <style name="dy" parent="@android:style/Widget">
+        <item name="android:paddingStart">@dimen/ae</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+    <style name="dz" parent="@android:style/Widget">
+        <item name="android:layout_alignParentStart">true</item>
+    </style>
+    <style name="e0" parent="@android:style/Widget">
+        <item name="android:layout_toStartOf">@id/edit_query</item>
+    </style>
+    <style name="e1" parent="@android:style/Widget">
+        <item name="android:layout_alignParentEnd">true</item>
+    </style>
+    <style name="e2" parent="@style/ci">
+        <item name="android:layout_toStartOf">@android:id/icon2</item>
+        <item name="android:layout_toEndOf">@android:id/icon1</item>
+    </style>
+    <style name="e3" parent="@android:style/Widget">
+        <item name="android:layout_marginStart">@dimen/ae</item>
+    </style>
+    <style name="e4" parent="@android:style/Widget">
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+    </style>
+    <style name="e5" parent="@style/c0">
+        <item name="android:paddingStart">@dimen/i</item>
+        <item name="android:paddingEnd">@dimen/h</item>
+    </style>
+    <style name="e6" parent="">
+    </style>
+    <style name="e7" parent="@style/e6">
+        <item name="android:textSize">@dimen/db</item>
+        <item name="android:textColor">@color/bp</item>
+        <item name="android:paddingLeft">@dimen/d9</item>
+        <item name="android:paddingTop">@dimen/da</item>
+        <item name="android:paddingRight">@dimen/d_</item>
+        <item name="android:paddingBottom">@dimen/d8</item>
+    </style>
+    <style name="e8" parent="@style/e7">
+        <item name="android:textColor">@color/bn</item>
+        <item name="android:background">@drawable/bh</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="e9" parent="@style/t">
+    </style>
+    <style name="e_" parent="@style/u">
+    </style>
+    <style name="ea" parent="@style/v">
+    </style>
+    <style name="eb" parent="@style/w">
+    </style>
+    <style name="ec" parent="@style/x">
+    </style>
+    <style name="ed" parent="@style/y">
+    </style>
+    <style name="ee" parent="@style/z">
+    </style>
+    <style name="ef" parent="@style/a0">
+    </style>
+    <style name="eg" parent="@style/a1">
+    </style>
+    <style name="eh" parent="@style/a2">
+    </style>
+    <style name="ei" parent="@style/a3">
+    </style>
+    <style name="ej" parent="@style/a4">
+    </style>
+    <style name="ek" parent="@style/a5">
+    </style>
+    <style name="el" parent="@style/es">
+    </style>
+    <style name="em" parent="@style/et">
+    </style>
+    <style name="en" parent="@style/ff">
+    </style>
+    <style name="eo" parent="@style/fg">
+    </style>
+    <style name="ep" parent="@style/a6">
+    </style>
+    <style name="eq" parent="@style/a7">
+    </style>
+    <style name="er" parent="@style/a8">
+    </style>
+    <style name="es" parent="@style/a_">
+    </style>
+    <style name="et" parent="@style/aa">
+    </style>
+    <style name="eu" parent="@style/ab">
+    </style>
+    <style name="ev" parent="@style/ac">
+    </style>
+    <style name="ew" parent="@style/ad">
+    </style>
+    <style name="ex" parent="@style/ae">
+    </style>
+    <style name="ey" parent="@style/af">
+    </style>
+    <style name="ez" parent="@style/ag">
+    </style>
+    <style name="f0" parent="@style/e9">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="f1" parent="@style/ai">
+    </style>
+    <style name="f2" parent="@style/aj">
+    </style>
+    <style name="f3" parent="@style/ak">
+    </style>
+    <style name="f4" parent="@style/al">
+    </style>
+    <style name="f5" parent="@style/am">
+    </style>
+    <style name="f6" parent="@style/an">
+    </style>
+    <style name="f7" parent="@style/f6">
+    </style>
+    <style name="f8" parent="@style/ao">
+    </style>
+    <style name="f9" parent="@style/f8">
+    </style>
+    <style name="f_" parent="@style/ap">
+    </style>
+    <style name="fa" parent="@style/aq">
+    </style>
+    <style name="fb" parent="@style/ar">
+    </style>
+    <style name="fc" parent="@style/as">
+    </style>
+    <style name="fd" parent="@style/at">
+    </style>
+    <style name="fe" parent="@style/au">
+    </style>
+    <style name="ff" parent="@style/av">
+    </style>
+    <style name="fg" parent="@style/aw">
+    </style>
+    <style name="fh" parent="@style/ax">
+    </style>
+    <style name="fi" parent="@style/ay">
+    </style>
+    <style name="fj" parent="@android:style/TextAppearance.StatusBar.EventContent">
+    </style>
+    <style name="fk" parent="@style/fj">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="fl" parent="@style/fk">
+    </style>
+    <style name="fm" parent="@style/fk">
+    </style>
+    <style name="fn" parent="@style/fl">
+    </style>
+    <style name="fo" parent="@style/fj">
+    </style>
+    <style name="fp" parent="@style/fj">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+    <style name="fq" parent="@style/fp">
+    </style>
+    <style name="fr" parent="@android:style/TextAppearance.StatusBar.EventContent.Title">
+    </style>
+    <style name="fs" parent="@style/fr">
+    </style>
+    <style name="ft" parent="@style/ed">
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="fu" parent="@style/ec">
+    </style>
+    <style name="fv" parent="@style/ec">
+        <item name="android:textColor">@color/b1</item>
+    </style>
+    <style name="fw" parent="@style/ec">
+        <item name="android:textColor">@color/b1</item>
+    </style>
+    <style name="fx" parent="@style/ec">
+        <item name="android:textColor">?attr/dx</item>
+    </style>
+    <style name="fy" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/cu</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="fz" parent="@style/eb">
+        <item name="android:textSize">@dimen/cx</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+        <item name="rh">true</item>
+    </style>
+    <style name="g0" parent="@style/az">
+    </style>
+    <style name="g1" parent="@style/b0">
+    </style>
+    <style name="g2" parent="@style/b1">
+    </style>
+    <style name="g3" parent="@style/b2">
+    </style>
+    <style name="g4" parent="@style/b3">
+    </style>
+    <style name="g5" parent="@style/gf">
+    </style>
+    <style name="g6" parent="@style/gg">
+    </style>
+    <style name="g7" parent="@style/gh">
+    </style>
+    <style name="g8" parent="@style/gi">
+    </style>
+    <style name="g9" parent="@style/gj">
+    </style>
+    <style name="g_" parent="@style/gk">
+    </style>
+    <style name="ga" parent="@style/gl">
+    </style>
+    <style name="gb" parent="@style/b4">
+    </style>
+    <style name="gc" parent="@style/b5">
+    </style>
+    <style name="gd" parent="@style/b7">
+    </style>
+    <style name="ge" parent="@style/b8">
+    </style>
+    <style name="gf" parent="@style/b9">
+    </style>
+    <style name="gg" parent="@style/b_">
+    </style>
+    <style name="gh" parent="@style/ba">
+    </style>
+    <style name="gi" parent="@style/bb">
+    </style>
+    <style name="gj" parent="@style/bd">
+    </style>
+    <style name="gk" parent="@style/be">
+    </style>
+    <style name="gl" parent="@style/gf">
+        <item name="t7">false</item>
+        <item name="tf">true</item>
+    </style>
+    <style name="gm" parent="@style/g3">
+        <item name="t7">false</item>
+        <item name="tf">true</item>
+    </style>
+    <style name="gn" parent="@style/g3">
+        <item name="el">@style/ja</item>
+        <item name="rs">?attr/e0</item>
+    </style>
+    <style name="go" parent="@style/gb">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/j</item>
+        <item name="bg">@style/j9</item>
+    </style>
+    <style name="gp" parent="@style/gf">
+        <item name="el">@style/ja</item>
+        <item name="rs">?attr/e0</item>
+    </style>
+    <style name="gq" parent="@style/gh">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/j</item>
+        <item name="bg">@style/j9</item>
+    </style>
+    <style name="gr" parent="@style/gp">
+        <item name="t7">false</item>
+        <item name="tf">true</item>
+    </style>
+    <style name="gs" parent="@style/gn">
+        <item name="t7">false</item>
+        <item name="tf">true</item>
+    </style>
+    <style name="gt" parent="@android:style/Theme.DeviceDefault.Light.Dialog">
+        <item name="android:layout_centerInParent">true</item>
+    </style>
+    <style name="gu" parent="@android:style/Theme.Holo.Light.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:layout_centerInParent">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="gv" parent="@style/bf">
+    </style>
+    <style name="gw" parent="@style/bg">
+    </style>
+    <style name="gx" parent="@style/bh">
+    </style>
+    <style name="gy" parent="@style/bi">
+    </style>
+    <style name="gz" parent="@style/bj">
+    </style>
+    <style name="h0" parent="@style/bk">
+    </style>
+    <style name="h1" parent="@style/bl">
+    </style>
+    <style name="h2" parent="@style/jj">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+    <style name="h3" parent="@style/jj">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+    <style name="h4" parent="@android:style/Theme.Holo.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/e6</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@style/f</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="h5" parent="@style/h4">
+    </style>
+    <style name="h6" parent="">
+    </style>
+    <style name="h7" parent="@style/bv">
+    </style>
+    <style name="h8" parent="@style/bw">
+    </style>
+    <style name="h9" parent="@style/bx">
+    </style>
+    <style name="h_" parent="@style/by">
+    </style>
+    <style name="ha" parent="@style/bz">
+    </style>
+    <style name="hb" parent="@style/c0">
+    </style>
+    <style name="hc" parent="@style/c1">
+    </style>
+    <style name="hd" parent="@style/c2">
+    </style>
+    <style name="he" parent="@style/c3">
+    </style>
+    <style name="hf" parent="@style/c4">
+    </style>
+    <style name="hg" parent="@style/c5">
+    </style>
+    <style name="hh" parent="@style/c6">
+    </style>
+    <style name="hi" parent="@style/c7">
+    </style>
+    <style name="hj" parent="@style/c8">
+    </style>
+    <style name="hk" parent="@style/c9">
+    </style>
+    <style name="hl" parent="@style/c_">
+    </style>
+    <style name="hm" parent="@style/ca">
+    </style>
+    <style name="hn" parent="@style/cb">
+    </style>
+    <style name="ho" parent="@style/cc">
+    </style>
+    <style name="hp" parent="@style/cd">
+    </style>
+    <style name="hq" parent="@style/ce">
+    </style>
+    <style name="hr" parent="@style/cf">
+    </style>
+    <style name="hs" parent="@style/cg">
+        <item name="dt">?attr/dz</item>
+    </style>
+    <style name="ht" parent="@style/e2">
+    </style>
+    <style name="hu" parent="@style/cj">
+    </style>
+    <style name="hv" parent="@style/ck">
+    </style>
+    <style name="hw" parent="@style/cl">
+    </style>
+    <style name="hx" parent="@style/cm">
+    </style>
+    <style name="hy" parent="@style/hx">
+    </style>
+    <style name="hz" parent="@style/cn">
+    </style>
+    <style name="i0" parent="@style/hz">
+    </style>
+    <style name="i1" parent="@style/co">
+    </style>
+    <style name="i2" parent="@style/cp">
+    </style>
+    <style name="i3" parent="@style/cq">
+    </style>
+    <style name="i4" parent="@style/i3">
+    </style>
+    <style name="i5" parent="@style/hb">
+    </style>
+    <style name="i6" parent="@style/hc">
+    </style>
+    <style name="i7" parent="@style/hd">
+    </style>
+    <style name="i8" parent="@style/he">
+    </style>
+    <style name="i9" parent="@style/hf">
+    </style>
+    <style name="i_" parent="@style/hg">
+    </style>
+    <style name="ia" parent="@style/ht">
+    </style>
+    <style name="ib" parent="@style/ii">
+    </style>
+    <style name="ic" parent="@style/ik">
+    </style>
+    <style name="id" parent="@style/cr">
+    </style>
+    <style name="ie" parent="@style/cs">
+    </style>
+    <style name="if_res_0x7f100166" parent="@style/iu">
+    </style>
+    <style name="ig" parent="@style/j0">
+    </style>
+    <style name="ih" parent="@style/ct">
+    </style>
+    <style name="ii" parent="@style/cu">
+    </style>
+    <style name="ij" parent="@style/cv">
+    </style>
+    <style name="ik" parent="@style/cw">
+    </style>
+    <style name="il" parent="@style/cx">
+    </style>
+    <style name="im" parent="@style/cy">
+    </style>
+    <style name="in" parent="@style/cz">
+    </style>
+    <style name="io" parent="@style/d0">
+    </style>
+    <style name="ip" parent="@style/d1">
+    </style>
+    <style name="iq" parent="@style/d2">
+    </style>
+    <style name="ir" parent="@style/d3">
+    </style>
+    <style name="is" parent="@style/d4">
+    </style>
+    <style name="it" parent="@style/d5">
+    </style>
+    <style name="iu" parent="@style/d6">
+    </style>
+    <style name="iv" parent="@style/d7">
+    </style>
+    <style name="iw" parent="@style/d8">
+    </style>
+    <style name="ix" parent="@style/d9">
+    </style>
+    <style name="iy" parent="@style/d_">
+    </style>
+    <style name="iz" parent="@style/iy">
+    </style>
+    <style name="j0" parent="@style/iz">
+    </style>
+    <style name="j1" parent="@style/da">
+    </style>
+    <style name="j2" parent="@style/db">
+    </style>
+    <style name="j3" parent="@style/dc">
+    </style>
+    <style name="j4" parent="@style/dd">
+    </style>
+    <style name="j5" parent="">
+    </style>
+    <style name="j6" parent="">
+    </style>
+    <style name="j7" parent="@style/de">
+    </style>
+    <style name="j8" parent="">
+        <item name="fh">@dimen/c1</item>
+        <item name="ib">?attr/ps</item>
+    </style>
+    <style name="j9" parent="@android:style/Widget">
+        <item name="android:background">?android:attr/colorBackground</item>
+        <item name="b3">true</item>
+        <item name="b5">auto</item>
+        <item name="b6">false</item>
+    </style>
+    <style name="j_" parent="@android:style/Widget">
+        <item name="fp">32dp</item>
+        <item name="qn">?attr/e2</item>
+    </style>
+    <style name="ja" parent="@style/jh">
+        <item name="qm">?attr/e2</item>
+    </style>
+    <style name="jb" parent="@android:style/Widget">
+        <item name="android:background">@drawable/ar</item>
+        <item name="ax">?attr/du</item>
+        <item name="ba">@dimen/c_</item>
+        <item name="fh">@dimen/ca</item>
+        <item name="fx">auto</item>
+        <item name="n7">@dimen/ce</item>
+        <item name="p9">?attr/dy</item>
+    </style>
+    <style name="jc" parent="">
+        <item name="android:background">?android:attr/windowBackground</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:maxWidth">@dimen/ci</item>
+        <item name="fh">@dimen/cf</item>
+    </style>
+    <style name="jd" parent="">
+        <item name="i7">#0000</item>
+    </style>
+    <style name="je" parent="@android:style/Widget">
+        <item name="android:background">@drawable/at</item>
+        <item name="android:paddingLeft">@dimen/cr</item>
+        <item name="android:paddingRight">@dimen/cr</item>
+        <item name="android:maxWidth">@dimen/cp</item>
+        <item name="android:minWidth">@dimen/cq</item>
+        <item name="fh">@dimen/cn</item>
+        <item name="m_">@dimen/cl</item>
+    </style>
+    <style name="jf" parent="@style/df">
+        <item name="r4">fill</item>
+        <item name="r9">fixed</item>
+    </style>
+    <style name="jg" parent="@android:style/Widget">
+        <item name="ep">@style/fv</item>
+        <item name="eq">@style/fu</item>
+        <item name="fl">@style/fw</item>
+        <item name="ho">@style/fx</item>
+        <item name="mw">@string/h0</item>
+        <item name="mx">@drawable/as</item>
+        <item name="mz">@color/b_</item>
+    </style>
+    <style name="jh" parent="@android:style/Widget">
+        <item name="qm">#000000</item>
+    </style>
+    <style name="ji" parent="">
+        <item name="android:activityOpenEnterAnimation">@anim/aj</item>
+        <item name="android:activityOpenExitAnimation">@anim/al</item>
+        <item name="android:activityCloseEnterAnimation">@anim/aj</item>
+        <item name="android:activityCloseExitAnimation">@anim/al</item>
+    </style>
+    <style name="appdownloader_style_detail_download_progress_bar" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:maxHeight">32dp</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:progressDrawable">@drawable/appdownloader_ad_detail_download_progress</item>
+        <item name="android:minHeight">32dp</item>
+    </style>
+    <style name="appdownloader_style_notification_text" parent="@android:style/TextAppearance.StatusBar.EventContent">
+    </style>
+    <style name="appdownloader_style_notification_title" parent="@android:style/TextAppearance.StatusBar.EventContent.Title">
+    </style>
+    <style name="appdownloader_style_progress_bar" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:maxHeight">6dp</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:progressDrawable">@drawable/appdownloader_download_progress_bar_horizontal</item>
+        <item name="android:minHeight">3dp</item>
+    </style>
+    <style name="jj" parent="@style/k">
+        <item name="android:windowBackground">@color/di</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="jk" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@color/dg</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="jl" parent="">
+        <item name="android:windowEnterAnimation">@anim/a7</item>
+        <item name="android:windowExitAnimation">@anim/a8</item>
+    </style>
+    <style name="jm" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/a9</item>
+        <item name="android:windowExitAnimation">@anim/a_</item>
+        <item name="android:animationDuration">3000</item>
+    </style>
+    <style name="jn" parent="">
+        <item name="android:textSize">10sp</item>
+        <item name="android:gravity">0x1</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:button">@null</item>
+        <item name="android:scaleType">5</item>
+        <item name="android:drawablePadding">1.5dp</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    <style name="jo" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:background">@color/bz</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="nd">@color/fz</item>
+        <item name="nf">@color/cz</item>
+        <item name="ng">@color/dg</item>
+        <item name="ni">#e83f46</item>
+        <item name="nj">@dimen/ds</item>
+        <item name="o1">@color/dg</item>
+        <item name="o3">45dp</item>
+        <item name="o4">true</item>
+        <item name="o6">@color/cd</item>
+        <item name="o7">0dp</item>
+    </style>
+    <style name="jp" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/aq</item>
+        <item name="android:windowExitAnimation">@anim/ar</item>
+    </style>
+    <style name="jq" parent="">
+        <item name="android:windowEnterAnimation">@anim/ai</item>
+        <item name="android:windowExitAnimation">@anim/ah</item>
+    </style>
+    <style name="jr" parent="">
+        <item name="android:windowEnterAnimation">@anim/aa</item>
+        <item name="android:windowExitAnimation">@anim/ab</item>
+    </style>
+    <style name="js" parent="">
+        <item name="android:windowEnterAnimation">@anim/w</item>
+        <item name="android:windowExitAnimation">@anim/v</item>
+    </style>
+    <style name="jt" parent="">
+        <item name="android:windowEnterAnimation">@anim/a3</item>
+        <item name="android:windowExitAnimation">@anim/a4</item>
+    </style>
+    <style name="ju" parent="">
+        <item name="android:windowEnterAnimation">@anim/aa</item>
+        <item name="android:windowExitAnimation">@anim/ab</item>
+    </style>
+    <style name="jv" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@color/dg</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="jw" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@color/dg</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="jx" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@color/dg</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="jy" parent="@android:style/Theme.Dialog">
+        <item name="android:backgroundDimAmount">0.3</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:background">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="jz" parent="">
+        <item name="android:layout_width">36dp</item>
+        <item name="android:layout_height">16dp</item>
+    </style>
+    <style name="k0" parent="">
+        <item name="android:layout_width">27dp</item>
+        <item name="android:layout_height">12dp</item>
+    </style>
+    <style name="k1" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/du</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginRight">15dp</item>
+        <item name="android:drawablePadding">5dp</item>
+    </style>
+    <style name="k2" parent="">
+        <item name="android:id">@id/main_album_border</item>
+        <item name="android:background">@color/e7</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">1px</item>
+        <item name="android:layout_marginLeft">10dp</item>
+        <item name="android:layout_marginTop">15dp</item>
+        <item name="android:layout_toRightOf">@id/main_iv_album_cover</item>
+        <item name="android:contentDescription">@string/e0</item>
+    </style>
+    <style name="k3" parent="">
+        <item name="android:textSize">9sp</item>
+        <item name="android:textColor">@color/du</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:id">@id/main_tv_category_tag</item>
+        <item name="android:background">@drawable/ez</item>
+        <item name="android:paddingLeft">5dp</item>
+        <item name="android:paddingTop">1dp</item>
+        <item name="android:paddingRight">5dp</item>
+        <item name="android:paddingBottom">1dp</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="k4" parent="">
+        <item name="android:id">@id/main_iv_album_cover</item>
+        <item name="android:background">@drawable/en</item>
+        <item name="android:padding">1px</item>
+        <item name="android:layout_width">65dp</item>
+        <item name="android:layout_height">65dp</item>
+        <item name="android:layout_marginLeft">15dp</item>
+        <item name="android:layout_marginBottom">15dp</item>
+        <item name="android:src">@drawable/mr</item>
+        <item name="android:scaleType">6</item>
+        <item name="android:layout_toRightOf">@id/main_tv_album_rank_num</item>
+        <item name="android:contentDescription">@string/dy</item>
+    </style>
+    <style name="k5" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#9b9b9b</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:id">@id/main_tv_album_display_price</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:contentDescription">@string/gd</item>
+    </style>
+    <style name="k6" parent="@style/k0">
+        <item name="android:id">@id/main_iv_album_pay_cover_tag</item>
+        <item name="android:src">@drawable/xh</item>
+        <item name="android:layout_alignLeft">@id/main_iv_album_cover</item>
+        <item name="android:layout_alignTop">@id/main_iv_album_cover</item>
+        <item name="android:contentDescription">@string/g4</item>
+    </style>
+    <style name="k7" parent="@style/k0">
+        <item name="android:id">@id/main_iv_album_pay_cover_tag</item>
+        <item name="android:src">@drawable/xh</item>
+        <item name="android:scaleType">7</item>
+        <item name="android:layout_alignLeft">@id/main_iv_album_cover</item>
+        <item name="android:layout_alignTop">@id/main_iv_album_cover</item>
+        <item name="android:contentDescription">@string/g4</item>
+    </style>
+    <style name="k8" parent="">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/eu</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:id">@id/main_tv_album_rank_num</item>
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:text">1</item>
+        <item name="android:layout_alignTop">@id/main_iv_album_cover</item>
+        <item name="android:contentDescription">@string/cn</item>
+    </style>
+    <style name="k9" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/f6</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:id">@id/main_tv_album_subtitle</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:text">@string/e9</item>
+        <item name="android:lines">1</item>
+        <item name="android:layout_below">@id/main_tv_album_title</item>
+        <item name="android:layout_alignLeft">@id/main_tv_album_title</item>
+        <item name="android:contentDescription">@string/e1</item>
+    </style>
+    <style name="k_" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/dp</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:id">@id/main_tv_album_title</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginLeft">10dp</item>
+        <item name="android:layout_marginRight">10dp</item>
+        <item name="android:text">@string/e9</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:layout_toRightOf">@id/main_iv_album_cover</item>
+        <item name="android:layout_alignTop">@id/main_iv_album_cover</item>
+        <item name="android:contentDescription">@string/e2</item>
+    </style>
+    <style name="ka" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/ef</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:background">@drawable/f2</item>
+        <item name="android:layout_width">96dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_marginLeft">6dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginRight">6dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    <style name="kb" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/eg</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:background">@drawable/f5</item>
+        <item name="android:layout_width">120dp</item>
+        <item name="android:layout_height">34dp</item>
+        <item name="android:layout_marginLeft">6dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginRight">6dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    <style name="kc" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="nd">@color/c7</item>
+        <item name="nf">@color/d8</item>
+        <item name="ng">@color/dg</item>
+        <item name="ni">@color/cc</item>
+        <item name="nj">@dimen/dt</item>
+        <item name="nz">true</item>
+        <item name="o1">@color/dg</item>
+        <item name="o3">45dp</item>
+        <item name="o4">true</item>
+        <item name="o6">@color/cd</item>
+        <item name="o7">0dp</item>
+    </style>
+    <style name="kd" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:textColor">#333333</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="ke" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#999999</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:background">#fbfbfb</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:drawablePadding">5dp</item>
+    </style>
+    <style name="kf" parent="">
+        <item name="android:background">@color/e5</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">@dimen/ec</item>
+        <item name="android:layout_marginLeft">@dimen/ed</item>
+        <item name="android:layout_marginRight">@dimen/ed</item>
+    </style>
+    <style name="kg" parent="">
+        <item name="android:background">@drawable/bs</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">1px</item>
+    </style>
+    <style name="kh" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/c1</item>
+        <item name="android:ellipsize">2</item>
+        <item name="android:gravity">0x13</item>
+        <item name="android:background">@drawable/by</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:maxEms">8</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:drawableRight">@drawable/d8</item>
+        <item name="android:drawablePadding">10dp</item>
+    </style>
+    <style name="ki" parent="@style/kh">
+        <item name="android:background">@drawable/bz</item>
+    </style>
+    <style name="kj" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/f4</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:background">@drawable/fa</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">32dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    <style name="kk" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@color/br</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="kl" parent="@style/gl">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@style/ji</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="tf">true</item>
+    </style>
+    <style name="km" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/au</item>
+        <item name="android:windowExitAnimation">@anim/av</item>
+        <item name="android:animationDuration">2000</item>
+    </style>
+    <style name="kn" parent="@android:style/Widget.Button">
+        <item name="android:background">@drawable/b8</item>
+    </style>
+    <style name="ko" parent="@android:style/Widget.Button">
+        <item name="android:background">@drawable/bd</item>
+    </style>
+    <style name="kp" parent="@android:style/Theme.Dialog">
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="kq" parent="@android:style/TextAppearance.StatusBar.EventContent">
+    </style>
+    <style name="kr" parent="@android:style/TextAppearance.StatusBar.EventContent.Title">
+    </style>
+    <style name="tt_Widget_ProgressBar_Horizontal" parent="">
+        <item name="android:maxHeight">20dp</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@drawable/tt_ad_download_progress_bar_horizontal</item>
+        <item name="android:minHeight">20dp</item>
+    </style>
+    <style name="tt_back_view" parent="">
+        <item name="android:background">#00000000</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginLeft">12dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:text">关闭</item>
+    </style>
+    <style name="tt_custom_dialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="tt_dislikeDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAnimationStyle">@style/tt_dislikeDialogAnimation</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="tt_dislikeDialogAnimation" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/tt_dislike_animation_show</item>
+        <item name="android:windowExitAnimation">@anim/tt_dislike_animation_dismiss</item>
+    </style>
+    <style name="tt_ss_popup_toast_anim" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="tt_wg_insert_dialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="tt_widget_gifView" parent="@android:style/Widget">
+    </style>
+</resources>

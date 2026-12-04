@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android" android:oneshot="true">
+    <item
+        android:duration="33"
+        android:drawable="@drawable/yk"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/yl"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/ym"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/yn"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/yo"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/yp"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/yq"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/yr"/>
+    <item
+        android:duration="33"
+        android:drawable="@drawable/ys"/>
+</animation-list>

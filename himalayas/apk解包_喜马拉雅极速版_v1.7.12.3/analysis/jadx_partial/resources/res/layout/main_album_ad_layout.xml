@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/by"
+    android:paddingTop="15dp"
+    android:descendantFocusability="blocksDescendants"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:contentDescription="专辑图"
+        style="@style/k4"/>
+    <TextView
+        android:layout_toLeftOf="@+id/main_more_frame"
+        style="@style/k_"/>
+    <TextView style="@style/k9"/>
+    <View
+        android:layout_alignParentBottom="true"
+        style="@style/k2"/>
+    <TextView
+        android:textSize="5sp"
+        android:textColor="#adadad"
+        android:id="@+id/main_ad_tag_iv_1"
+        android:background="@drawable/cv"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_below="@+id/main_tv_album_subtitle"
+        android:layout_alignLeft="@+id/main_tv_album_title"/>
+    <TextView
+        android:textSize="5sp"
+        android:textColor="#adadad"
+        android:id="@+id/main_ad_tag_iv_2"
+        android:background="@drawable/cv"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="15dp"
+        android:layout_marginBottom="-4dp"
+        android:text="广告"
+        android:layout_alignBottom="@+id/main_iv_album_cover"
+        android:layout_alignParentRight="true"/>
+</RelativeLayout>

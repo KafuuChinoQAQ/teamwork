@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#00000000"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_gravity="center"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.ximalaya.ting.android.framework.view.image.RoundImageView
+            android:id="@+id/main_guide_banner"
+            android:layout_width="300dp"
+            android:layout_height="408dp"
+            android:src="#00000000"
+            android:scaleType="fitXY"
+            android:layout_below="@+id/main_money_coin_all_layout"
+            android:layout_centerHorizontal="true"/>
+        <com.ximalaya.ting.android.framework.view.image.RoundImageView
+            android:id="@+id/main_iv_close"
+            android:paddingLeft="10dp"
+            android:paddingTop="20dp"
+            android:paddingRight="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/nw"
+            android:scaleType="centerCrop"
+            android:layout_below="@+id/main_guide_banner"
+            android:layout_centerHorizontal="true"
+            app:corner_radius="4dp"/>
+    </RelativeLayout>
+</FrameLayout>

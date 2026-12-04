@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Nenda mwanzo</string>
+    <string name="b">Nenda juu</string>
+    <string name="c">Chaguo zaidi</string>
+    <string name="d">Nimemaliza</string>
+    <string name="e">Angalia zote</string>
+    <string name="f">Chagua programu</string>
+    <string name="g">IMEZIMWA</string>
+    <string name="h">IMEWASHWA</string>
+    <string name="u">Tafuta…</string>
+    <string name="v">Futa hoja</string>
+    <string name="w">Hoja ya utafutaji</string>
+    <string name="x">Tafuta</string>
+    <string name="y">Wasilisha hoja</string>
+    <string name="z">Tafuta kwa kutamka</string>
+    <string name="a0">Shiriki na:</string>
+    <string name="a1">Shiriki ukitumia %s</string>
+    <string name="a2">Kunja</string>
+    <string name="hr">Tafuta</string>
+    <string name="i7">999+</string>
+</resources>

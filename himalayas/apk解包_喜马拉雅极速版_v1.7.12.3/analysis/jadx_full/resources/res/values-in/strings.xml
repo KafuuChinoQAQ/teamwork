@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Navigasi ke beranda</string>
+    <string name="b">Navigasi naik</string>
+    <string name="c">Opsi lain</string>
+    <string name="d">Selesai</string>
+    <string name="e">Lihat semua</string>
+    <string name="f">Pilih aplikasi</string>
+    <string name="g">NONAKTIF</string>
+    <string name="h">AKTIF</string>
+    <string name="u">Telusuri...</string>
+    <string name="v">Hapus kueri</string>
+    <string name="w">Kueri penelusuran</string>
+    <string name="x">Telusuri</string>
+    <string name="y">Kirim kueri</string>
+    <string name="z">Penelusuran suara</string>
+    <string name="a0">Bagikan dengan</string>
+    <string name="a1">Bagikan ke %s</string>
+    <string name="a2">Ciutkan</string>
+    <string name="hr">Telusuri</string>
+    <string name="i7">999+</string>
+</resources>

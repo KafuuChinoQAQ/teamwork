@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Boshiga o‘tish</string>
+    <string name="b">Yuqoriga o‘tish</string>
+    <string name="c">Boshqa parametrlar</string>
+    <string name="d">Tayyor</string>
+    <string name="e">Barchasini ko‘rish</string>
+    <string name="f">Dastur tanlang</string>
+    <string name="g">O‘CHIQ</string>
+    <string name="h">YONIQ</string>
+    <string name="u">Qidirish…</string>
+    <string name="v">So‘rovni tozalash</string>
+    <string name="w">So‘rovni izlash</string>
+    <string name="x">Qidirish</string>
+    <string name="y">So‘rov yaratish</string>
+    <string name="z">Ovozli qidiruv</string>
+    <string name="a0">Ruxsat berish</string>
+    <string name="a1">%s orqali ulashish</string>
+    <string name="a2">Yig‘ish</string>
+    <string name="hr">Qidirish</string>
+    <string name="i7">999+</string>
+</resources>

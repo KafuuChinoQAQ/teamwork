@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Zulazulela ekhaya</string>
+    <string name="b">Zulazulela phezulu</string>
+    <string name="c">Izinketho eziningi</string>
+    <string name="d">Kwenziwe</string>
+    <string name="e">Buka konke</string>
+    <string name="f">Khetha uhlelo lokusebenza</string>
+    <string name="g">VALIWE</string>
+    <string name="h">VULIWE</string>
+    <string name="u">Iyasesha...</string>
+    <string name="v">Sula inkinga</string>
+    <string name="w">Umbuzo wosesho</string>
+    <string name="x">Sesha</string>
+    <string name="y">Hambisa umbuzo</string>
+    <string name="z">Ukusesha ngezwi</string>
+    <string name="a0">Yabelana no-</string>
+    <string name="a1">Yabelana ne-%s</string>
+    <string name="a2">Goqa</string>
+    <string name="hr">Sesha</string>
+    <string name="i7">999+</string>
+</resources>

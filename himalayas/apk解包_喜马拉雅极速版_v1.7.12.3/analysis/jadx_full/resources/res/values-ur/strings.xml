@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">ہوم پر نیویگیٹ کریں</string>
+    <string name="b">اوپر نیویگیٹ کریں</string>
+    <string name="c">مزید اختیارات</string>
+    <string name="d">ہو گیا</string>
+    <string name="e">سبھی دیکھیں</string>
+    <string name="f">ایک ایپ منتخب کریں</string>
+    <string name="g">آف</string>
+    <string name="h">آن</string>
+    <string name="u">تلاش کریں…</string>
+    <string name="v">استفسار صاف کریں</string>
+    <string name="w">استفسار تلاش کریں</string>
+    <string name="x">تلاش کریں</string>
+    <string name="y">استفسار جمع کرائیں</string>
+    <string name="z">صوتی تلاش</string>
+    <string name="a0">اشتراک کریں مع</string>
+    <string name="a1">%s کے ساتھ اشتراک کریں</string>
+    <string name="a2">سکیڑیں</string>
+    <string name="hr">تلاش</string>
+    <string name="i7">‎999+‎</string>
+</resources>

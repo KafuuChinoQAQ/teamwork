@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="x">440dp</dimen>
+    <dimen name="a1">60%</dimen>
+    <dimen name="a2">90%</dimen>
+    <dimen name="a3">60%</dimen>
+    <dimen name="a4">90%</dimen>
+    <dimen name="a7">55%</dimen>
+    <dimen name="a8">80%</dimen>
+</resources>

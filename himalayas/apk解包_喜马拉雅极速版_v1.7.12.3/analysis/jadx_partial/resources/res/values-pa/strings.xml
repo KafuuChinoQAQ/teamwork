@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">ਹੋਮ \'ਤੇ ਜਾਓ</string>
+    <string name="b">ਉੱਪਰ ਜਾਓ</string>
+    <string name="c">ਹੋਰ ਚੋਣਾਂ</string>
+    <string name="d">ਹੋ ਗਿਆ</string>
+    <string name="e">ਸਭ ਦੇਖੋ</string>
+    <string name="f">ਇੱਕ ਐਪ ਚੁਣੋ</string>
+    <string name="g">ਬੰਦ</string>
+    <string name="h">ਤੇ</string>
+    <string name="u">ਖੋਜ…</string>
+    <string name="v">ਸਵਾਲ ਹਟਾਓ</string>
+    <string name="w">ਖੋਜ ਪੁੱਛਗਿੱਛ</string>
+    <string name="x">ਖੋਜੋ</string>
+    <string name="y">ਸਵਾਲ ਪ੍ਰਸਤੁਤ ਕਰੋ</string>
+    <string name="z">ਵੌਇਸ ਖੋਜ</string>
+    <string name="a0">ਇਸ ਨਾਲ ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="a1">%s ਨਾਲ ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="a2">ਨਸ਼ਟ ਕਰੋ</string>
+    <string name="hr">ਖੋਜੋ</string>
+    <string name="i7">999+</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="cg" parent="@style/ch">
+        <item name="az">18.66dp</item>
+        <item name="f9">24dp</item>
+        <item name="gz">3.33dp</item>
+    </style>
+</resources>

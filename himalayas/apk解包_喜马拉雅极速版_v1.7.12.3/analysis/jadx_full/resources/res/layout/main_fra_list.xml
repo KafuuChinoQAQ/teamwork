@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.ximalaya.ting.android.framework.view.refreshload.RefreshLoadMoreListView xmlns:ptr="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/main_listview"
+        android:paddingTop="@dimen/dz"
+        android:paddingBottom="@dimen/dm"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:listSelector="@color/f8"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:overScrollMode="always"
+        ptr:ptrDrawable="@drawable/mz"
+        ptr:ptrHeaderTextColor="@color/f7"
+        ptr:ptrShowIndicator="false"/>
+    <FrameLayout
+        android:id="@+id/main_title_bar"
+        android:background="@drawable/gc"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dz"/>
+</merge>

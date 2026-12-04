@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">ഹോമിലേക്ക് നാവിഗേറ്റുചെയ്യുക</string>
+    <string name="b">മുകളിലേക്ക് നാവിഗേറ്റുചെയ്യുക</string>
+    <string name="c">കൂടുതൽ‍ ഓപ്‌ഷനുകള്‍</string>
+    <string name="d">പൂർത്തിയാക്കി</string>
+    <string name="e">എല്ലാം കാണുക</string>
+    <string name="f">ഒരു അപ്ലിക്കേഷൻ തിരഞ്ഞെടുക്കുക</string>
+    <string name="g">ഓഫ്</string>
+    <string name="h">ഓൺ</string>
+    <string name="u">തിരയുക…</string>
+    <string name="v">അന്വേഷണം മായ്‌ക്കുക</string>
+    <string name="w">തിരയൽ അന്വേഷണം</string>
+    <string name="x">തിരയൽ</string>
+    <string name="y">അന്വേഷണം സമർപ്പിക്കുക</string>
+    <string name="z">ശബ്ദതിരയൽ</string>
+    <string name="a0">ഇവരുമായി പങ്കിടുക</string>
+    <string name="a1">%s-മായി പങ്കിടുക</string>
+    <string name="a2">ചുരുക്കുക</string>
+    <string name="hr">തിരയുക</string>
+    <string name="i7">999+</string>
+</resources>

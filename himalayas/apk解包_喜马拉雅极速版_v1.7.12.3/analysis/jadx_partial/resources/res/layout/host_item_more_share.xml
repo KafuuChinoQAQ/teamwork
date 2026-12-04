@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/host_iv_more_share"
+        android:background="@drawable/c1"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_centerHorizontal="true"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/c0"
+        android:gravity="center"
+        android:id="@+id/host_tv_more_share"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_below="@+id/host_iv_more_share"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

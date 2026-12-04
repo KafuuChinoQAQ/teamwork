@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.ximalaya.ting.android.host.view.other.MyViewPager
+        android:id="@+id/host_viewpager"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <RelativeLayout
+        android:id="@+id/host_top_view_lay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.ximalaya.ting.android.framework.view.pageindicator.CirclePageIndicator
+            android:id="@+id/host_indicator_dot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_centerHorizontal="true"
+            app:centered="false"
+            app:extraSpacing="5dp"
+            app:fillColor="@color/c8"
+            app:isCircle="false"
+            app:pageColor="@color/c6"
+            app:radius="5dp"
+            app:rect_width="12dp"
+            app:strokeWidth="0dp"/>
+        <TextView
+            android:textSize="11sp"
+            android:textColor="#ffea6347"
+            android:id="@+id/host_jump_over"
+            android:background="@drawable/d5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:text="跳过"
+            android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+</RelativeLayout>

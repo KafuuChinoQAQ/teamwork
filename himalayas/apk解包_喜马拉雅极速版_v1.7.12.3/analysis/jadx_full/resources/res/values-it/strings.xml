@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Vai alla home page</string>
+    <string name="b">Vai in alto</string>
+    <string name="c">Altre opzioni</string>
+    <string name="d">Fine</string>
+    <string name="e">Visualizza tutte</string>
+    <string name="f">Scegli un\'applicazione</string>
+    <string name="g">OFF</string>
+    <string name="h">ON</string>
+    <string name="u">Cerca…</string>
+    <string name="v">Cancella query</string>
+    <string name="w">Query di ricerca</string>
+    <string name="x">Cerca</string>
+    <string name="y">Invia query</string>
+    <string name="z">Ricerca vocale</string>
+    <string name="a0">Condividi con</string>
+    <string name="a1">Condividi tramite %s</string>
+    <string name="a2">Comprimi</string>
+    <string name="hr">Ricerca</string>
+    <string name="i7">999+</string>
+</resources>

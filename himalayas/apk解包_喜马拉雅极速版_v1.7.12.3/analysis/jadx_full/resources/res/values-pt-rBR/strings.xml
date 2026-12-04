@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Navegar para a página inicial</string>
+    <string name="b">Navegar para cima</string>
+    <string name="c">Mais opções</string>
+    <string name="d">Concluído</string>
+    <string name="e">Ver tudo</string>
+    <string name="f">Selecione um app</string>
+    <string name="g">DESATIVAR</string>
+    <string name="h">ATIVAR</string>
+    <string name="u">Pesquisar...</string>
+    <string name="v">Limpar consulta</string>
+    <string name="w">Consulta de pesquisa</string>
+    <string name="x">Pesquisar</string>
+    <string name="y">Enviar consulta</string>
+    <string name="z">Pesquisa por voz</string>
+    <string name="a0">Compartilhar com</string>
+    <string name="a1">Compartilhar com %s</string>
+    <string name="a2">Recolher</string>
+    <string name="hr">Pesquisar</string>
+    <string name="i7">999+</string>
+</resources>

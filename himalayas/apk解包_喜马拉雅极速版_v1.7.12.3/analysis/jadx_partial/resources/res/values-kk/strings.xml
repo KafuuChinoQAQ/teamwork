@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Негізгі бетте қозғалу</string>
+    <string name="b">Жоғары қозғалу</string>
+    <string name="c">Басқа опциялар</string>
+    <string name="d">Дайын</string>
+    <string name="e">Барлығын көру</string>
+    <string name="f">Қолданбаны таңдау</string>
+    <string name="g">ӨШІРУЛІ</string>
+    <string name="h">ҚОСУЛЫ</string>
+    <string name="u">Іздеу…</string>
+    <string name="v">Сұрақты жою</string>
+    <string name="w">Сұрақты іздеу</string>
+    <string name="x">Іздеу</string>
+    <string name="y">Сұрақты жіберу</string>
+    <string name="z">Дауыс арқылы іздеу</string>
+    <string name="a0">Бөлісу</string>
+    <string name="a1">%s қолданбасымен бөлісу</string>
+    <string name="a2">Тасалау</string>
+    <string name="hr">Іздеу</string>
+    <string name="i7">999+</string>
+</resources>

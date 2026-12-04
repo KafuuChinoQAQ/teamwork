@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Navigați la ecranul de pornire</string>
+    <string name="b">Navigați în sus</string>
+    <string name="c">Mai multe opțiuni</string>
+    <string name="d">Terminat</string>
+    <string name="e">Afișați-le pe toate</string>
+    <string name="f">Alegeți o aplicație</string>
+    <string name="g">DEZACTIVAȚI</string>
+    <string name="h">ACTIVAT</string>
+    <string name="u">Căutați…</string>
+    <string name="v">Ștergeți interogarea</string>
+    <string name="w">Interogare de căutare</string>
+    <string name="x">Căutați</string>
+    <string name="y">Trimiteți interogarea</string>
+    <string name="z">Căutare vocală</string>
+    <string name="a0">Trimiteți la</string>
+    <string name="a1">Trimiteți folosind %s</string>
+    <string name="a2">Restrângeți</string>
+    <string name="hr">Căutați</string>
+    <string name="i7">˃999</string>
+</resources>

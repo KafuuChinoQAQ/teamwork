@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_rl_bottom_control_layout"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/main_ll_batch_delate"
+        android:background="@color/f9"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+        <TextView
+            android:textSize="18sp"
+            android:textColor="@color/eh"
+            android:gravity="center"
+            android:id="@+id/main_batch_delete_track"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:text="删除"
+            android:drawableLeft="@drawable/gd"
+            android:drawablePadding="10dp"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/dt"
+        android:gravity="center"
+        android:id="@+id/main_tv_bottom_size_tip"
+        android:background="@color/d_"
+        android:layout_width="match_parent"
+        android:layout_height="25dp"
+        android:text="已选0首声音  0MB 共0分钟"
+        android:layout_above="@+id/main_ll_batch_delate"/>
+    <View
+        android:background="@color/dk"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:layout_above="@+id/main_tv_bottom_size_tip"/>
+</RelativeLayout>

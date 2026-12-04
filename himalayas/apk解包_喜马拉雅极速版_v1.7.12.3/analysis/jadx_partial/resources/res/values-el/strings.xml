@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Πλοήγηση στην αρχική σελίδα</string>
+    <string name="b">Πλοήγηση προς τα επάνω</string>
+    <string name="c">Περισσότερες επιλογές</string>
+    <string name="d">Τέλος</string>
+    <string name="e">Προβολή όλων</string>
+    <string name="f">Επιλέξτε κάποια εφαρμογή</string>
+    <string name="g">ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ</string>
+    <string name="h">ΕΝΕΡΓΟΠΟΙΗΣΗ</string>
+    <string name="u">Αναζήτηση…</string>
+    <string name="v">Διαγραφή ερωτήματος</string>
+    <string name="w">Ερώτημα αναζήτησης</string>
+    <string name="x">Αναζήτηση</string>
+    <string name="y">Υποβολή ερωτήματος</string>
+    <string name="z">Φωνητική αναζήτηση</string>
+    <string name="a0">Κοινή χρήση με</string>
+    <string name="a1">Κοινή χρήση με %s</string>
+    <string name="a2">Σύμπτυξη</string>
+    <string name="hr">Αναζήτηση</string>
+    <string name="i7">999+</string>
+</resources>

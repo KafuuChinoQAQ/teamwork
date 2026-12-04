@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/shanyan_privacy_rootlayout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_gravity="center"
+        android:id="@+id/shanyan_privacy_checkbox_rootlayout"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <CheckBox
+            android:id="@+id/shanyan_privacy_checkbox"
+            android:background="@drawable/umcsdk_check_image"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:checked="true"
+            android:button="@null"/>
+    </RelativeLayout>
+    <TextView
+        android:textSize="10sp"
+        android:textColor="#222222"
+        android:layout_gravity="center"
+        android:id="@+id/shanyan_privacy_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="同意《运营商服务协议》并授权闪验获取本机号码"
+        android:lineSpacingMultiplier="1.3"/>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Движи се кон дома</string>
+    <string name="b">Движи се нагоре</string>
+    <string name="c">Повеќе опции</string>
+    <string name="d">Готово</string>
+    <string name="e">Види ги сите</string>
+    <string name="f">Избери апликација</string>
+    <string name="g">ИСКЛУЧЕНО</string>
+    <string name="h">ВКЛУЧЕНО</string>
+    <string name="u">Пребарување…</string>
+    <string name="v">Исчисти барање</string>
+    <string name="w">Пребарај барање</string>
+    <string name="x">Пребарај</string>
+    <string name="y">Поднеси барање</string>
+    <string name="z">Гласовно пребарување</string>
+    <string name="a0">Сподели со</string>
+    <string name="a1">Сподели со %s</string>
+    <string name="a2">Собери</string>
+    <string name="hr">Пребарај</string>
+    <string name="i7">999+</string>
+</resources>

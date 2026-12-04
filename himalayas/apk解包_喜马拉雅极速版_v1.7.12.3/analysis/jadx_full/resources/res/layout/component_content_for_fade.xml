@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/comp_content_fade"
+    android:background="@color/ao"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">   
+    <com.ximalaya.ting.android.host.hybrid.provider.ui.fadetitle.DefaultFadeTitleView
+        android:id="@+id/comp_fade_titleview"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/bq"/>
+</FrameLayout>

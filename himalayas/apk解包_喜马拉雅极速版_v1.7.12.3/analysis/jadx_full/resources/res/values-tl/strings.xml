@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Mag-navigate patungo sa home</string>
+    <string name="b">Mag-navigate pataas</string>
+    <string name="c">Higit pang mga opsyon</string>
+    <string name="d">Tapos na</string>
+    <string name="e">Tingnan lahat</string>
+    <string name="f">Pumili ng isang app</string>
+    <string name="g">I-OFF</string>
+    <string name="h">I-ON</string>
+    <string name="u">Maghanap…</string>
+    <string name="v">I-clear ang query</string>
+    <string name="w">Query sa paghahanap</string>
+    <string name="x">Maghanap</string>
+    <string name="y">Isumite ang query</string>
+    <string name="z">Paghahanap gamit ang boses</string>
+    <string name="a0">Ibahagi sa/kay</string>
+    <string name="a1">Ibahagi gamit ang %s</string>
+    <string name="a2">I-collapse</string>
+    <string name="hr">Maghanap</string>
+    <string name="i7">999+</string>
+</resources>

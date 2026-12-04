@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/main_title_bar"
+        android:background="@drawable/gc"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dz"/>
+    <ListView
+        android:id="@+id/main_listview"
+        android:paddingBottom="@dimen/dm"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:listSelector="@color/f8"
+        android:divider="@null"
+        android:dividerHeight="10dp"
+        android:layout_below="@+id/main_title_bar"
+        android:overScrollMode="always"/>
+</RelativeLayout>

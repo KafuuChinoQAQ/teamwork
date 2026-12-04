@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Orientohu për në shtëpi</string>
+    <string name="b">Ngjitu lart</string>
+    <string name="c">Opsione të tjera</string>
+    <string name="d">U krye!</string>
+    <string name="e">Shikoji të gjitha</string>
+    <string name="f">Zgjidh një aplikacion</string>
+    <string name="g">JOAKTIV</string>
+    <string name="h">AKTIV</string>
+    <string name="u">Kërko...</string>
+    <string name="v">Pastro pyetjen</string>
+    <string name="w">Kërko pyetjen</string>
+    <string name="x">Kërko</string>
+    <string name="y">Dërgo pyetjen</string>
+    <string name="z">Kërkim me zë</string>
+    <string name="a0">Shpërnda publikisht me</string>
+    <string name="a1">Ndaje me %s</string>
+    <string name="a2">Shpalos</string>
+    <string name="hr">Kërko</string>
+    <string name="i7">999+</string>
+</resources>

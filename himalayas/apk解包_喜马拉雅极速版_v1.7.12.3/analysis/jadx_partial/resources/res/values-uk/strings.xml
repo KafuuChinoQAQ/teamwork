@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Перейти на головний</string>
+    <string name="b">Перейти вгору</string>
+    <string name="c">Інші опції</string>
+    <string name="d">Готово</string>
+    <string name="e">Переглянути всі</string>
+    <string name="f">Вибрати програму</string>
+    <string name="g">ВИМК.</string>
+    <string name="h">УВІМК.</string>
+    <string name="u">Пошук…</string>
+    <string name="v">Очистити запит</string>
+    <string name="w">Пошуковий запит</string>
+    <string name="x">Пошук</string>
+    <string name="y">Надіслати запит</string>
+    <string name="z">Голосовий пошук</string>
+    <string name="a0">Надіслати через</string>
+    <string name="a1">Поділитися через додаток %s</string>
+    <string name="a2">Згорнути</string>
+    <string name="hr">Пошук</string>
+    <string name="i7">999+</string>
+</resources>

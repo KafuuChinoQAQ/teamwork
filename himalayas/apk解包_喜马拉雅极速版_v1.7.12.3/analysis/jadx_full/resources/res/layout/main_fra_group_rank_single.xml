@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:id="@+id/main_top_title_lay"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:contentDescription="@string/gt">
+        <ImageView
+            android:id="@+id/main_iv_back"
+            android:clickable="true"
+            android:layout_width="@dimen/eg"
+            android:layout_height="48dp"
+            android:src="@drawable/ct"
+            android:scaleType="centerInside"
+            android:layout_alignParentLeft="true"
+            android:contentDescription="退出当前页面"/>
+        <TextView
+            android:textSize="18sp"
+            android:gravity="center_vertical"
+            android:id="@+id/main_tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:maxLines="1"
+            android:layout_centerHorizontal="true"/>
+        <ImageView
+            android:id="@+id/main_iv_arrow"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/main_tv_title"
+            android:foregroundGravity="center"
+            android:contentDescription=" "/>
+        <View
+            android:id="@+id/main_horizontal_divider"
+            android:background="#e8e8e8"
+            android:layout_width="wrap_content"
+            android:layout_height="1px"
+            android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+    <com.astuetz.PagerSlidingTabStrip
+        android:id="@+id/main_tabs"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_below="@+id/main_top_title_lay"
+        app:pstsShouldExpand="true"
+        style="@style/jo"/>
+    <com.ximalaya.ting.android.host.view.other.MyViewPager
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/main_tabs"/>
+</RelativeLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">التنقل إلى الشاشة الرئيسية</string>
+    <string name="b">التنقل إلى أعلى</string>
+    <string name="c">خيارات إضافية</string>
+    <string name="d">تم</string>
+    <string name="e">عرض الكل</string>
+    <string name="f">اختيار تطبيق</string>
+    <string name="g">إيقاف</string>
+    <string name="h">تشغيل</string>
+    <string name="u">بحث…</string>
+    <string name="v">محو طلب البحث</string>
+    <string name="w">طلب البحث</string>
+    <string name="x">بحث</string>
+    <string name="y">إرسال طلب البحث</string>
+    <string name="z">البحث الصوتي</string>
+    <string name="a0">مشاركة مع</string>
+    <string name="a1">مشاركة مع %s</string>
+    <string name="a2">تصغير</string>
+    <string name="hr">البحث</string>
+    <string name="i7">+999</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Перейти на главный экран</string>
+    <string name="b">Перейти вверх</string>
+    <string name="c">Другие параметры</string>
+    <string name="d">Готово</string>
+    <string name="e">Показать все</string>
+    <string name="f">Выбрать приложение</string>
+    <string name="g">ОТКЛ.</string>
+    <string name="h">ВКЛ.</string>
+    <string name="u">Поиск</string>
+    <string name="v">Удалить запрос</string>
+    <string name="w">Поисковый запрос</string>
+    <string name="x">Поиск</string>
+    <string name="y">Отправить запрос</string>
+    <string name="z">Голосовой поиск</string>
+    <string name="a0">Открыть доступ</string>
+    <string name="a1">Открыть доступ приложению \"%s\"</string>
+    <string name="a2">Свернуть</string>
+    <string name="hr">Поиск</string>
+    <string name="i7">&gt;999</string>
+</resources>

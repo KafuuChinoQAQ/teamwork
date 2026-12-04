@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Zur Startseite</string>
+    <string name="b">Nach oben</string>
+    <string name="c">Weitere Optionen</string>
+    <string name="d">Fertig</string>
+    <string name="e">Alle ansehen</string>
+    <string name="f">App auswählen</string>
+    <string name="g">Aus</string>
+    <string name="h">An</string>
+    <string name="u">Suchen…</string>
+    <string name="v">Suchanfrage löschen</string>
+    <string name="w">Suchanfrage</string>
+    <string name="x">Suchen</string>
+    <string name="y">Suchanfrage senden</string>
+    <string name="z">Sprachsuche</string>
+    <string name="a0">Freigeben für</string>
+    <string name="a1">Mit %s teilen</string>
+    <string name="a2">Minimieren</string>
+    <string name="hr">Suchen</string>
+    <string name="i7">999+</string>
+</resources>

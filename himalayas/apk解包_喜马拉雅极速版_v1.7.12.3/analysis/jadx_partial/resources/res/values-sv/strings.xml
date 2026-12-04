@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Visa startsidan</string>
+    <string name="b">Navigera uppåt</string>
+    <string name="c">Fler alternativ</string>
+    <string name="d">Klart</string>
+    <string name="e">Visa alla</string>
+    <string name="f">Välj en app</string>
+    <string name="g">AV</string>
+    <string name="h">PÅ</string>
+    <string name="u">Sök …</string>
+    <string name="v">Ta bort frågan</string>
+    <string name="w">Sökfråga</string>
+    <string name="x">Sök</string>
+    <string name="y">Skicka fråga</string>
+    <string name="z">Röstsökning</string>
+    <string name="a0">Dela med</string>
+    <string name="a1">Dela med %s</string>
+    <string name="a2">Komprimera</string>
+    <string name="hr">Sök</string>
+    <string name="i7">&gt;999</string>
+</resources>

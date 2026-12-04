@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">瀏覽首頁</string>
+    <string name="b">向上瀏覽</string>
+    <string name="c">更多選項</string>
+    <string name="d">完成</string>
+    <string name="e">查看全部</string>
+    <string name="f">選擇應用程式</string>
+    <string name="g">關閉</string>
+    <string name="h">開啟</string>
+    <string name="u">搜尋…</string>
+    <string name="v">清除查詢</string>
+    <string name="w">搜尋查詢</string>
+    <string name="x">搜尋</string>
+    <string name="y">提交查詢</string>
+    <string name="z">語音搜尋</string>
+    <string name="a0">選擇分享對象</string>
+    <string name="a1">與「%s」分享</string>
+    <string name="a2">收合</string>
+    <string name="b2">喜馬拉雅極速版</string>
+    <string name="hr">搜尋</string>
+    <string name="i7">999+</string>
+</resources>

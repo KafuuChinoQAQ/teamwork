@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">होमवर नेव्‍हिगेट करा</string>
+    <string name="b">वर नेव्‍हिगेट करा</string>
+    <string name="c">अधिक पर्याय</string>
+    <string name="d">पूर्ण झाले</string>
+    <string name="e">सर्व पहा</string>
+    <string name="f">एक अ‍ॅप निवडा</string>
+    <string name="g">बंद</string>
+    <string name="h">चालू</string>
+    <string name="u">शोधा…</string>
+    <string name="v">क्‍वेरी स्‍पष्‍ट करा</string>
+    <string name="w">शोध क्वेरी</string>
+    <string name="x">शोध</string>
+    <string name="y">क्वेरी सबमिट करा</string>
+    <string name="z">व्हॉइस शोध</string>
+    <string name="a0">यांच्यासह सामायिक करा</string>
+    <string name="a1">%s सह शेअर करा</string>
+    <string name="a2">संक्षिप्त करा</string>
+    <string name="hr">शोधा</string>
+    <string name="i7">999+</string>
+</resources>

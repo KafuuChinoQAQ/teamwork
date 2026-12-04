@@ -1,0 +1,54 @@
+package cn.com.chinatelecom.account.api.a;
+
+import java.security.InvalidKeyException;
+import java.security.KeyFactory;
+import java.security.NoSuchAlgorithmException;
+import java.security.PublicKey;
+import java.security.interfaces.RSAPublicKey;
+import java.security.spec.X509EncodedKeySpec;
+import javax.crypto.BadPaddingException;
+import javax.crypto.Cipher;
+import javax.crypto.IllegalBlockSizeException;
+import javax.crypto.NoSuchPaddingException;
+
+/* JADX INFO: loaded from: classes.dex */
+public class b {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static String f993a = "RSA/ECB/PKCS1Padding";
+
+    public static String a(String str, RSAPublicKey rSAPublicKey) {
+        try {
+            return c.a(a(rSAPublicKey, str.getBytes()));
+        } catch (Exception e) {
+            e.printStackTrace();
+            return "";
+        }
+    }
+
+    public static PublicKey a(String str) {
+        return KeyFactory.getInstance("RSA").generatePublic(new X509EncodedKeySpec(a.a(str)));
+    }
+
+    public static byte[] a(RSAPublicKey rSAPublicKey, byte[] bArr) throws Exception {
+        if (rSAPublicKey == null) {
+            throw new Exception("加密公钥为空, 请设置");
+        }
+        try {
+            Cipher cipher = Cipher.getInstance(f993a);
+            cipher.init(1, rSAPublicKey);
+            return cipher.doFinal(bArr);
+        } catch (InvalidKeyException unused) {
+            throw new Exception("加密公钥非法,请检查");
+        } catch (NoSuchAlgorithmException unused2) {
+            throw new Exception("无此加密算法");
+        } catch (BadPaddingException unused3) {
+            throw new Exception("明文数据已损坏");
+        } catch (IllegalBlockSizeException unused4) {
+            throw new Exception("明文长度非法");
+        } catch (NoSuchPaddingException e) {
+            e.printStackTrace();
+            return null;
+        }
+    }
+}

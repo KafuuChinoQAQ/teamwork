@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/host_barrage_item_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="@drawable/df"
+        android:layout_width="wrap_content"
+        android:layout_height="19dp"
+        android:layout_alignParentRight="true">
+        <com.ximalaya.ting.android.framework.view.image.RoundImageView
+            android:layout_gravity="center_vertical"
+            android:id="@+id/host_barrage_mate_ic"
+            android:clickable="false"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_marginLeft="4dp"
+            android:layout_marginRight="3dp"
+            android:scaleType="centerCrop"
+            app:corner_radius="13dp"/>
+        <TextView
+            android:textSize="9sp"
+            android:textColor="@color/di"
+            android:ellipsize="end"
+            android:layout_gravity="center_vertical"
+            android:id="@+id/host_barrage_name_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:layout_weight="1"/>
+        <TextView
+            android:textSize="9sp"
+            android:textColor="@color/di"
+            android:layout_gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="8dp"
+            android:text=" 刚挑战过"/>
+    </LinearLayout>
+</RelativeLayout>

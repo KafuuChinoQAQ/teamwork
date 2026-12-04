@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/main_head_layout"
+        android:background="@color/di"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dz"/>
+    <ScrollView
+        android:paddingBottom="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/main_head_layout">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.ximalaya.ting.lite.main.login.LoginView
+                android:id="@+id/main_layout_login_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="90dp"/>
+        </RelativeLayout>
+    </ScrollView>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/du"
+        android:gravity="center_horizontal"
+        android:id="@+id/main_regiset_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="33dp"
+        android:text="登录即代表您同意《用户协议》"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

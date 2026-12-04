@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="aq" parent="@android:style/TextAppearance.Material.Widget.Button.Borderless.Colored">
+    </style>
+    <style name="ar" parent="@android:style/TextAppearance.Material.Widget.Button.Colored">
+    </style>
+    <style name="fl" parent="@style/fk">
+    </style>
+    <style name="fo" parent="@style/fj">
+    </style>
+    <style name="fq" parent="@style/fp">
+    </style>
+    <style name="fs" parent="@style/fr">
+    </style>
+</resources>

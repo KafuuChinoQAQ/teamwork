@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="g5" parent="@style/g3">
+    </style>
+    <style name="g6" parent="@style/g3">
+    </style>
+    <style name="g7" parent="@style/gb">
+    </style>
+    <style name="g8" parent="@style/gc">
+    </style>
+    <style name="g9" parent="@style/gd">
+    </style>
+    <style name="g_" parent="@style/ge">
+    </style>
+    <style name="ga" parent="@style/gm">
+    </style>
+</resources>

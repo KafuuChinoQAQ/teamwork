@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="b2" parent="@style/l2">
+    </style>
+    <style name="b9" parent="@style/l3">
+    </style>
+    <style name="l2" parent="@style/ku">
+        <item name="z">?android:attr/actionModeShareDrawable</item>
+        <item name="fe">?android:attr/editTextBackground</item>
+    </style>
+    <style name="l3" parent="@style/kw">
+        <item name="z">?android:attr/actionModeShareDrawable</item>
+        <item name="fe">?android:attr/editTextBackground</item>
+    </style>
+</resources>

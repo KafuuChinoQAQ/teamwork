@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="k" parent="@android:style/Theme.Holo.Light">
+        <item name="android:defaultFocusHighlightEnabled">false</item>
+    </style>
+    <style name="b2" parent="@style/l8">
+    </style>
+    <style name="b9" parent="@style/l9">
+    </style>
+    <style name="l8" parent="@style/l4">
+        <item name="e0">?android:attr/colorError</item>
+    </style>
+    <style name="l9" parent="@style/l5">
+        <item name="e0">?android:attr/colorError</item>
+    </style>
+    <style name="l_" parent="@style/bu">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+    <style name="la" parent="@style/kz">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+    <style name="dc" parent="@style/l_">
+    </style>
+    <style name="de" parent="@style/la">
+    </style>
+</resources>

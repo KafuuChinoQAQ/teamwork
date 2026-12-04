@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Navigeerimine avaekraanile</string>
+    <string name="b">Navigeerimine üles</string>
+    <string name="c">Rohkem valikuid</string>
+    <string name="d">Valmis</string>
+    <string name="e">Kuva kõik</string>
+    <string name="f">Valige rakendus</string>
+    <string name="g">VÄLJAS</string>
+    <string name="h">SEES</string>
+    <string name="u">Otsige …</string>
+    <string name="v">Päringu tühistamine</string>
+    <string name="w">Otsingupäring</string>
+    <string name="x">Otsing</string>
+    <string name="y">Päringu esitamine</string>
+    <string name="z">Häälotsing</string>
+    <string name="a0">Jagamine:</string>
+    <string name="a1">Jagamine rakendusega %s</string>
+    <string name="a2">Ahendamine</string>
+    <string name="hr">Otsing</string>
+    <string name="i7">999+</string>
+</resources>

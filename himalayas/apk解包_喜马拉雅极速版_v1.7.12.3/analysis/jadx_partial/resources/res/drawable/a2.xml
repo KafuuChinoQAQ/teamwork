@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="@dimen/z"
+    android:insetRight="@dimen/z"
+    android:insetTop="@dimen/z"
+    android:insetBottom="@dimen/z">
+    <selector>
+        <item
+            android:state_checked="false"
+            android:state_pressed="false">
+            <layer-list>
+                <item android:drawable="@drawable/kx"/>
+                <item android:drawable="@drawable/kn"/>
+            </layer-list>
+        </item>
+        <item>
+            <layer-list>
+                <item android:drawable="@drawable/kw"/>
+                <item android:drawable="@drawable/kn"/>
+            </layer-list>
+        </item>
+    </selector>
+</inset>

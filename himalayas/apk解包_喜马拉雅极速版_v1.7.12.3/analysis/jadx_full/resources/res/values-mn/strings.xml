@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Нүүр хуудас руу шилжих</string>
+    <string name="b">Дээш шилжих</string>
+    <string name="c">Нэмэлт сонголтууд</string>
+    <string name="d">Дууссан</string>
+    <string name="e">Бүгдийг харах</string>
+    <string name="f">Апп сонгох</string>
+    <string name="g">ИДЭВХГҮЙ</string>
+    <string name="h">ИДЭВХТЭЙ</string>
+    <string name="u">Хайх...</string>
+    <string name="v">Асуулгыг цэвэрлэх</string>
+    <string name="w">Хайх асуулга</string>
+    <string name="x">Хайх</string>
+    <string name="y">Асуулгыг илгээх</string>
+    <string name="z">Дуут хайлт</string>
+    <string name="a0">Хуваалцах</string>
+    <string name="a1">%s-тай хуваалцах</string>
+    <string name="a2">Хумих</string>
+    <string name="hr">Хайлт</string>
+    <string name="i7">999+</string>
+</resources>

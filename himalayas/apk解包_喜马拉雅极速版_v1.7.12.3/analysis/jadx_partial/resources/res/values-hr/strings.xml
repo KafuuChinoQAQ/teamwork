@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Idi na početnu</string>
+    <string name="b">Idi gore</string>
+    <string name="c">Dodatne opcije</string>
+    <string name="d">Gotovo</string>
+    <string name="e">Prikaži sve</string>
+    <string name="f">Odabir aplikacije</string>
+    <string name="g">ISKLJUČENO</string>
+    <string name="h">UKLJUČENO</string>
+    <string name="u">Pretražite…</string>
+    <string name="v">Izbriši upit</string>
+    <string name="w">Upit za pretraživanje</string>
+    <string name="x">Pretraživanje</string>
+    <string name="y">Pošalji upit</string>
+    <string name="z">Glasovno pretraživanje</string>
+    <string name="a0">Dijeljenje sa</string>
+    <string name="a1">Dijeli putem aplikacije %s</string>
+    <string name="a2">Sažmi</string>
+    <string name="hr">Pretraživanje</string>
+    <string name="i7">999+</string>
+</resources>

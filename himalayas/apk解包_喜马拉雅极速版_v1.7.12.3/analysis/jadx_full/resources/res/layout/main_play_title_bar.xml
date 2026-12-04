@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dz">
+    <ImageView
+        android:id="@+id/main_iv_play_status"
+        android:padding="5dp"
+        android:layout_width="35dp"
+        android:layout_height="@dimen/dz"
+        android:src="@drawable/d_"
+        android:scaleType="centerInside"
+        android:tint="@color/dl"
+        android:layout_toLeftOf="@+id/main_tv_play_status"
+        android:contentDescription="播放状态"/>
+    <TextView
+        android:textSize="15sp"
+        android:textColor="@color/dl"
+        android:gravity="center"
+        android:id="@+id/main_tv_play_status"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dz"
+        android:layout_marginLeft="4dp"
+        android:layout_marginRight="5dp"
+        android:text="未播放"
+        android:layout_centerHorizontal="true"/>
+    <ImageView
+        android:id="@+id/main_iv_play_status_rhythm"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dz"
+        android:src="@drawable/nq"
+        android:scaleType="centerInside"
+        android:tint="@color/dl"
+        android:layout_toRightOf="@+id/main_tv_play_status"
+        android:contentDescription="播放状态"/>
+</RelativeLayout>

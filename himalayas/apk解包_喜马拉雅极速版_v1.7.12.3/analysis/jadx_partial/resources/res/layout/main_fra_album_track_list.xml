@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/main_layout_header"
+        layout="@layout/main_layout_album_list_head"/>
+    <com.ximalaya.ting.android.framework.view.refreshload.RefreshLoadMoreListView xmlns:ptr="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/main_id_stickynavlayout_innerscrollview"
+        android:paddingBottom="200dp"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:listSelector="@color/f8"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:layout_below="@+id/main_layout_header"
+        android:overScrollMode="never"
+        ptr:ptrDrawable="@drawable/mz"
+        ptr:ptrHeaderTextColor="@color/f7"
+        ptr:ptrShowIndicator="false"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:id="@+id/main_tv_update_tip"
+        android:background="#f3f4f5"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="26dp"
+        android:text="已加载前20条"
+        android:layout_below="@+id/main_layout_header"
+        android:alpha="0.9"/>
+</merge>

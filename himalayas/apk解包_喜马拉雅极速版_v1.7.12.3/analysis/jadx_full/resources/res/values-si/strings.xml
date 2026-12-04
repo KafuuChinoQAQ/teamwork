@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">ගෙදරට සංචාලනය කරන්න</string>
+    <string name="b">ඉහලට සංචාලනය කරන්න</string>
+    <string name="c">තවත් විකල්ප</string>
+    <string name="d">අවසාන වූ</string>
+    <string name="e">සියල්ල බලන්න</string>
+    <string name="f">යෙදුමක් තෝරන්න</string>
+    <string name="g">ක්‍රියාවිරහිතයි</string>
+    <string name="h">ක්‍රියාත්මකයි</string>
+    <string name="u">සොයන්න...</string>
+    <string name="v">විමසුම හිස් කරන්න</string>
+    <string name="w">සෙවුම් විමසුම</string>
+    <string name="x">සෙවීම</string>
+    <string name="y">විමසුම යොමු කරන්න</string>
+    <string name="z">හඬ සෙවීම</string>
+    <string name="a0">සමඟ බෙදාගන්න</string>
+    <string name="a1">%s සමඟ බෙදා ගන්න</string>
+    <string name="a2">හකුළන්න</string>
+    <string name="hr">සොයන්න</string>
+    <string name="i7">999+</string>
+</resources>

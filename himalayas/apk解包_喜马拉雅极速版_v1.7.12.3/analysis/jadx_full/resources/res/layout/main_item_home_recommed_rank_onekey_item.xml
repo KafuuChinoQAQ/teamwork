@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_rl_root_container"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.ximalaya.ting.android.framework.view.image.RoundImageView
+        android:id="@+id/main_iv_one_rank"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:src="#f3f4f5"
+        android:scaleType="centerCrop"
+        app:corner_radius="4dp"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/main_ll_two"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp">
+        <com.ximalaya.ting.android.framework.view.image.RoundImageView
+            android:id="@+id/main_iv_two_rank"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:src="#f3f4f5"
+            android:scaleType="centerCrop"
+            android:layout_weight="1"
+            app:corner_radius="4dp"/>
+        <Space
+            android:layout_width="11dp"
+            android:layout_height="wrap_content"/>
+        <com.ximalaya.ting.android.framework.view.image.RoundImageView
+            android:id="@+id/main_iv_two_onekey"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:src="#f3f4f5"
+            android:scaleType="centerCrop"
+            android:layout_weight="1"
+            app:corner_radius="4dp"/>
+    </LinearLayout>
+</RelativeLayout>

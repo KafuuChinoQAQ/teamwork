@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">นำทางไปหน้าแรก</string>
+    <string name="b">นำทางขึ้น</string>
+    <string name="c">ตัวเลือกอื่น</string>
+    <string name="d">เสร็จสิ้น</string>
+    <string name="e">ดูทั้งหมด</string>
+    <string name="f">เลือกแอป</string>
+    <string name="g">ปิด</string>
+    <string name="h">เปิด</string>
+    <string name="u">ค้นหา…</string>
+    <string name="v">ล้างข้อความค้นหา</string>
+    <string name="w">ข้อความค้นหา</string>
+    <string name="x">ค้นหา</string>
+    <string name="y">ส่งข้อความค้นหา</string>
+    <string name="z">ค้นหาด้วยเสียง</string>
+    <string name="a0">แชร์กับ</string>
+    <string name="a1">แชร์ทาง %s</string>
+    <string name="a2">ยุบ</string>
+    <string name="hr">ค้นหา</string>
+    <string name="i7">999+</string>
+</resources>

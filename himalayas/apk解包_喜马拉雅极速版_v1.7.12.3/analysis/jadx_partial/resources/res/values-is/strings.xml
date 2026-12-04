@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Fara heim</string>
+    <string name="b">Fara upp</string>
+    <string name="c">Fleiri valkostir</string>
+    <string name="d">Lokið</string>
+    <string name="e">Sjá allt</string>
+    <string name="f">Veldu forrit</string>
+    <string name="g">SLÖKKT</string>
+    <string name="h">KVEIKT</string>
+    <string name="u">Leita…</string>
+    <string name="v">Hreinsa fyrirspurn</string>
+    <string name="w">Leitarfyrirspurn</string>
+    <string name="x">Leita</string>
+    <string name="y">Senda fyrirspurn</string>
+    <string name="z">Raddleit</string>
+    <string name="a0">Deila með</string>
+    <string name="a1">Deila með %s</string>
+    <string name="a2">Minnka</string>
+    <string name="hr">Leita</string>
+    <string name="i7">999+</string>
+</resources>

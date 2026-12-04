@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">ກັບໄປໜ້າຫຼັກ</string>
+    <string name="b">ຂຶ້ນເທິງ</string>
+    <string name="c">ໂຕເລືອກອື່ນ</string>
+    <string name="d">ແລ້ວໆ</string>
+    <string name="e">ເບິ່ງທັງຫມົດ</string>
+    <string name="f">ເລືອກແອັບຯ</string>
+    <string name="g">ປິດ</string>
+    <string name="h">ເປີດ</string>
+    <string name="u">ຊອກຫາ</string>
+    <string name="v">ລຶບຂໍ້ຄວາມຊອກຫາ</string>
+    <string name="w">ຊອກຫາ</string>
+    <string name="x">ຊອກຫາ</string>
+    <string name="y">ສົ່ງການຊອກຫາ</string>
+    <string name="z">ຊອກຫາດ້ວຍສຽງ</string>
+    <string name="a0">ແບ່ງປັນກັບ</string>
+    <string name="a1">ແບ່ງປັນດ້ວຍ %s</string>
+    <string name="a2">ຫຍໍ້</string>
+    <string name="hr">ຊອກຫາ</string>
+    <string name="i7">999+</string>
+</resources>

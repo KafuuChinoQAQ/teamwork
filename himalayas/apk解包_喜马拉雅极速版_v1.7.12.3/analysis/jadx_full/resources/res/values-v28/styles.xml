@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="h5" parent="@style/h4">
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+    </style>
+</resources>

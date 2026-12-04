@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">پیمایش به صفحه اصلی</string>
+    <string name="b">پیمایش به بالا</string>
+    <string name="c">گزینه‌های بیشتر</string>
+    <string name="d">تمام</string>
+    <string name="e">مشاهده همه</string>
+    <string name="f">انتخاب برنامه</string>
+    <string name="g">خاموش</string>
+    <string name="h">روشن</string>
+    <string name="u">جستجو…</string>
+    <string name="v">پاک کردن عبارت جستجو</string>
+    <string name="w">عبارت جستجو</string>
+    <string name="x">جستجو</string>
+    <string name="y">ارسال عبارت جستجو</string>
+    <string name="z">جستجوی گفتاری</string>
+    <string name="a0">اشتراک‌گذاری با</string>
+    <string name="a1">اشتراک‌گذاری با %s</string>
+    <string name="a2">کوچک کردن</string>
+    <string name="hr">جستجو</string>
+    <string name="i7">۹۹۹+</string>
+</resources>

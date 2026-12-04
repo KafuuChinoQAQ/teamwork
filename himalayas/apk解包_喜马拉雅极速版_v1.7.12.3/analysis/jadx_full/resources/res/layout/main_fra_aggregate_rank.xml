@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:src="@drawable/tp"
+        android:scaleType="centerCrop"/>
+    <RelativeLayout
+        android:id="@+id/main_top_title_lay"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:contentDescription="@string/gt">
+        <ImageView
+            android:id="@+id/main_iv_back"
+            android:clickable="true"
+            android:layout_width="@dimen/eg"
+            android:layout_height="48dp"
+            android:src="@drawable/ti"
+            android:scaleType="centerInside"
+            android:layout_alignParentLeft="true"
+            android:contentDescription="退出当前页面"/>
+    </RelativeLayout>
+    <com.astuetz.PagerSlidingTabStrip
+        android:id="@+id/main_tabs"
+        android:background="@drawable/i1"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="116dp"
+        app:pstsActivateTextColor="#111111"
+        app:pstsDeactivateTextColor="#999999"
+        app:pstsIndicatorHeight="3dp"
+        app:pstsShouldExpand="true"
+        app:pstsUnderlineColor="#e8e8e8"
+        app:pstsUnderlineHeight="1px"
+        style="@style/jo"/>
+    <com.ximalaya.ting.android.host.view.other.MyViewPager
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/main_tabs"/>
+</RelativeLayout>

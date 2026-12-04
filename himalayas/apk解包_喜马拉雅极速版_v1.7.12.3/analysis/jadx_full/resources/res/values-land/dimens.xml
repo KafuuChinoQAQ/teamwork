@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="c">48dp</dimen>
+    <dimen name="fg">32dp</dimen>
+    <dimen name="b8">12dp</dimen>
+    <dimen name="b_">14dp</dimen>
+</resources>

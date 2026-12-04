@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/host_firework_total_layout"
+    android:background="@color/cn"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/host_close_firework"
+        android:paddingBottom="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/nw"
+        android:layout_alignRight="@+id/host_firework_container"
+        android:layout_centerHorizontal="true"/>
+    <FrameLayout
+        android:id="@+id/host_firework_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/host_close_firework"
+        android:layout_centerHorizontal="true">
+        <com.ximalaya.ting.android.framework.view.image.RoundImageView
+            android:id="@+id/host_video_background"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            app:border_width="0dp"
+            app:corner_radius="8dp"/>
+    </FrameLayout>
+</RelativeLayout>

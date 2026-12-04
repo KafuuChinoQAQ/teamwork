@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:id="@+id/host_weixin_group_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_centerHorizontal="true">
+        <com.ximalaya.ting.android.host.view.image.TouchableImageView
+            android:id="@+id/main_group_share_img"
+            android:focusable="false"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            app:image_type="1"/>
+    </FrameLayout>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="#ff999999"
+        android:gravity="center"
+        android:id="@+id/main_group_share_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="微信朋友圈"
+        android:maxLines="1"
+        android:layout_below="@+id/host_weixin_group_icon"
+        android:layout_centerHorizontal="true"/>
+    <ImageView
+        android:id="@+id/host_group_share_corner"
+        android:visibility="gone"
+        android:layout_width="24dp"
+        android:layout_height="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"/>
+</RelativeLayout>

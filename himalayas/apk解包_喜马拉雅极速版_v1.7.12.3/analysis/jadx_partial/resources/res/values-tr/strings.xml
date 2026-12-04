@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Ana ekrana git</string>
+    <string name="b">Yukarı git</string>
+    <string name="c">Diğer seçenekler</string>
+    <string name="d">Bitti</string>
+    <string name="e">Tümünü göster</string>
+    <string name="f">Bir uygulama seçin</string>
+    <string name="g">KAPAT</string>
+    <string name="h">AÇ</string>
+    <string name="u">Ara…</string>
+    <string name="v">Sorguyu temizle</string>
+    <string name="w">Arama sorgusu</string>
+    <string name="x">Ara</string>
+    <string name="y">Sorguyu gönder</string>
+    <string name="z">Sesli arama</string>
+    <string name="a0">Şununla paylaş</string>
+    <string name="a1">%s ile paylaş</string>
+    <string name="a2">Daralt</string>
+    <string name="hr">Ara</string>
+    <string name="i7">999+</string>
+</resources>

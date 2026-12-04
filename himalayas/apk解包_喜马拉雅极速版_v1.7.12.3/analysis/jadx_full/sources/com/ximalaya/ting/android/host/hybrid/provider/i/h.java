@@ -1,0 +1,92 @@
+package com.ximalaya.ting.android.host.hybrid.provider.i;
+
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.TextView;
+import com.coloros.mcssdk.mode.Message;
+import com.ximalaya.ting.android.hybridview.component.Component;
+import com.ximalaya.ting.android.hybridview.p;
+import com.ximalaya.ting.android.hybridview.z;
+import com.ximalaya.ting.android.xmtrace.AutoTraceHelper;
+import com.ximalaya.ting.android.xmtrace.PluginAgent;
+import org.json.JSONObject;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class h extends com.ximalaya.ting.android.hybridview.e.c {
+    @Override // com.ximalaya.ting.android.hybridview.e.c
+    public boolean PE() {
+        return false;
+    }
+
+    @Override // com.ximalaya.ting.android.hybridview.e.c
+    public void a(p pVar, JSONObject jSONObject, com.ximalaya.ting.android.hybridview.e.d.a aVar, Component component, String str) {
+        super.a(pVar, jSONObject, aVar, component, str);
+        TextView textViewI = i(pVar);
+        if (textViewI == null) {
+            aVar.b(z.ajr());
+            return;
+        }
+        String strOptString = jSONObject.optString(Message.TITLE);
+        if (!TextUtils.isEmpty(strOptString)) {
+            textViewI.setText(strOptString);
+        }
+        textViewI.setOnClickListener(new AnonymousClass1(aVar));
+        AutoTraceHelper.d(textViewI, "");
+    }
+
+    /* JADX INFO: renamed from: com.ximalaya.ting.android.host.hybrid.provider.i.h$1, reason: invalid class name */
+    class AnonymousClass1 implements View.OnClickListener {
+        private static final org.a.a.a.InterfaceC0333a ajc$tjp_0 = null;
+        final /* synthetic */ com.ximalaya.ting.android.hybridview.e.d.a bNi;
+
+        static {
+            ajc$preClinit();
+        }
+
+        private static void ajc$preClinit() {
+            org.a.b.b.b bVar = new org.a.b.b.b("SetNavTitleClickableAction.java", AnonymousClass1.class);
+            ajc$tjp_0 = bVar.a("method-execution", bVar.b("1", "onClick", "com.ximalaya.ting.android.host.hybrid.provider.nav.SetNavTitleClickableAction$1", "android.view.View", "v", "", "void"), 45);
+        }
+
+        AnonymousClass1(com.ximalaya.ting.android.hybridview.e.d.a aVar) {
+            this.bNi = aVar;
+        }
+
+        static final void a(AnonymousClass1 anonymousClass1, View view, org.a.a.a aVar) {
+            anonymousClass1.bNi.b(z.ajq());
+        }
+
+        @Override // android.view.View.OnClickListener
+        public void onClick(View view) throws Throwable {
+            org.a.a.a aVarA = org.a.b.b.b.a(ajc$tjp_0, this, this, view);
+            PluginAgent.aspectOf().onClick(aVarA);
+            com.ximalaya.a.f.Hn().b(new i(new Object[]{this, view, aVarA}).linkClosureAndJoinPoint(69648));
+        }
+    }
+
+    @Override // com.ximalaya.ting.android.hybridview.e.c
+    public void b(p pVar) {
+        super.b(pVar);
+        TextView textViewI = i(pVar);
+        if (textViewI != null) {
+            textViewI.setOnClickListener(null);
+            AutoTraceHelper.d(textViewI, "");
+        }
+    }
+
+    private TextView i(p pVar) {
+        View contentView;
+        if (pVar == null) {
+            return null;
+        }
+        com.ximalaya.ting.android.hybridview.view.h titleView = pVar.getTitleView();
+        boolean z = titleView instanceof com.ximalaya.ting.android.hybridview.view.g;
+        if (titleView == null || (contentView = titleView.getContentView()) == null) {
+            return null;
+        }
+        if (!z) {
+            return (TextView) contentView.findViewById(com.ximalaya.ting.android.host.a.e.comp_actionbar_title);
+        }
+        return (TextView) contentView.findViewById(com.ximalaya.ting.android.host.a.e.comp_actionbar_fade_title);
+    }
+}

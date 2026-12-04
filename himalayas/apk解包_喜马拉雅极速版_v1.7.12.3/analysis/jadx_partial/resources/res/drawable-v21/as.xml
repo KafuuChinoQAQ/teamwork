@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_checked="true"
+        android:id="@+id/visible"
+        android:drawable="@drawable/l0"/>
+    <item
+        android:id="@+id/masked"
+        android:drawable="@drawable/l1"/>
+    <transition
+        android:drawable="@drawable/jn"
+        android:toId="@+id/visible"
+        android:fromId="@+id/masked"/>
+    <transition
+        android:drawable="@drawable/jm"
+        android:toId="@+id/masked"
+        android:fromId="@+id/visible"/>
+</animated-selector>

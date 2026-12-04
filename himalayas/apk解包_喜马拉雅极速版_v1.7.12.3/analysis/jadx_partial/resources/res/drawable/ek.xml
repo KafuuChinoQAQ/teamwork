@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="5dp"/>
+            <stroke
+                android:width="1px"
+                android:color="@color/eo"/>
+            <solid android:color="#4cd9dfe5"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="top|right"
+        android:height="15dp"
+        android:width="15dp">
+        <bitmap
+            android:gravity="top|right"
+            android:src="@drawable/tl"/>
+    </item>
+</layer-list>

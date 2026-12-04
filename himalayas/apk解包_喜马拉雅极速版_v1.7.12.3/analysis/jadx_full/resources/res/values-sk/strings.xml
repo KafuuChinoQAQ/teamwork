@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Prejsť na plochu</string>
+    <string name="b">Prejsť hore</string>
+    <string name="c">Ďalšie možnosti</string>
+    <string name="d">Hotovo</string>
+    <string name="e">Zobraziť všetko</string>
+    <string name="f">Zvoľte aplikáciu</string>
+    <string name="g">VYPNUTÉ</string>
+    <string name="h">ZAPNUTÉ</string>
+    <string name="u">Vyhľadať…</string>
+    <string name="v">Vymazať dopyt</string>
+    <string name="w">Vyhľadávací dopyt</string>
+    <string name="x">Hľadať</string>
+    <string name="y">Odoslať dopyt</string>
+    <string name="z">Hlasové vyhľadávanie</string>
+    <string name="a0">Zdieľať pomocou</string>
+    <string name="a1">Zdieľať s aplikáciou %s</string>
+    <string name="a2">Zbaliť</string>
+    <string name="hr">Vyhľadávanie</string>
+    <string name="i7">999+</string>
+</resources>

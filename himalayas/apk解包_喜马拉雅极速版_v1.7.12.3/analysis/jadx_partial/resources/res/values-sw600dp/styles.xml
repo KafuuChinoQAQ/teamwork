@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="jf" parent="@style/df">
+        <item name="r4">center</item>
+        <item name="r9">fixed</item>
+    </style>
+</resources>

@@ -1,0 +1,41 @@
+package com.google.gson.b;
+
+import java.text.DateFormat;
+import java.text.SimpleDateFormat;
+import java.util.Locale;
+
+/* JADX INFO: loaded from: classes.dex */
+public class j {
+    public static DateFormat bd(int i, int i2) {
+        return new SimpleDateFormat(fV(i) + " " + fW(i2), Locale.US);
+    }
+
+    private static String fV(int i) {
+        switch (i) {
+            case 0:
+                return "EEEE, MMMM d, yyyy";
+            case 1:
+                return "MMMM d, yyyy";
+            case 2:
+                return "MMM d, yyyy";
+            case 3:
+                return "M/d/yy";
+            default:
+                throw new IllegalArgumentException("Unknown DateFormat style: " + i);
+        }
+    }
+
+    private static String fW(int i) {
+        switch (i) {
+            case 0:
+            case 1:
+                return "h:mm:ss a z";
+            case 2:
+                return "h:mm:ss a";
+            case 3:
+                return "h:mm a";
+            default:
+                throw new IllegalArgumentException("Unknown DateFormat style: " + i);
+        }
+    }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Joan orri nagusira</string>
+    <string name="b">Joan gora</string>
+    <string name="c">Aukera gehiago</string>
+    <string name="d">Eginda</string>
+    <string name="e">Ikusi guztiak</string>
+    <string name="f">Aukeratu aplikazio bat</string>
+    <string name="g">DESAKTIBATUTA</string>
+    <string name="h">AKTIBATUTA</string>
+    <string name="u">Bilatu…</string>
+    <string name="v">Garbitu kontsulta</string>
+    <string name="w">Bilaketa-kontsulta</string>
+    <string name="x">Bilatu</string>
+    <string name="y">Bidali kontsulta</string>
+    <string name="z">Ahozko bilaketa</string>
+    <string name="a0">Partekatu hauekin</string>
+    <string name="a1">Partekatu %s aplikazioarekin</string>
+    <string name="a2">Tolestu</string>
+    <string name="hr">Bilatu</string>
+    <string name="i7">999+</string>
+</resources>

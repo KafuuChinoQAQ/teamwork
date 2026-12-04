@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Siirry etusivulle</string>
+    <string name="b">Siirry ylös</string>
+    <string name="c">Lisää</string>
+    <string name="d">Valmis</string>
+    <string name="e">Näytä kaikki</string>
+    <string name="f">Valitse sovellus</string>
+    <string name="g">POIS KÄYTÖSTÄ</string>
+    <string name="h">KÄYTÖSSÄ</string>
+    <string name="u">Haku…</string>
+    <string name="v">Tyhjennä kysely</string>
+    <string name="w">Hakulauseke</string>
+    <string name="x">Haku</string>
+    <string name="y">Lähetä kysely</string>
+    <string name="z">Puhehaku</string>
+    <string name="a0">Jakaminen:</string>
+    <string name="a1">Jaa sovelluksessa %s</string>
+    <string name="a2">Kutista</string>
+    <string name="hr">Haku</string>
+    <string name="i7">999+</string>
+</resources>

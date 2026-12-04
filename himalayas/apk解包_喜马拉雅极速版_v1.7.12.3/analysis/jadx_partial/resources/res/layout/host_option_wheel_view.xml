@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <include
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp"
+        layout="@layout/host_include_pickerview_topbar"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="@android:color/white"
+        android:paddingLeft="10dp"
+        android:paddingTop="14dp"
+        android:paddingRight="10dp"
+        android:paddingBottom="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.ximalaya.ting.android.host.view.datepicker.WheelView
+            android:id="@+id/host_wheel_option_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:bg_color="@android:color/white"
+            app:lineColor="#e8e8e8"
+            app:lineHeight="1dp"
+            app:lineMargin="0dp"/>
+    </LinearLayout>
+</LinearLayout>

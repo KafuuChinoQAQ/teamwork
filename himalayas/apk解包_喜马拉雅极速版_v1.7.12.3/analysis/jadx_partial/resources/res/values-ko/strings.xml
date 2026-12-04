@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">홈 탐색</string>
+    <string name="b">위로 탐색</string>
+    <string name="c">옵션 더보기</string>
+    <string name="d">완료</string>
+    <string name="e">전체 보기</string>
+    <string name="f">앱 선택</string>
+    <string name="g">사용 안함</string>
+    <string name="h">사용</string>
+    <string name="u">검색...</string>
+    <string name="v">검색어 삭제</string>
+    <string name="w">검색어</string>
+    <string name="x">검색</string>
+    <string name="y">검색어 보내기</string>
+    <string name="z">음성 검색</string>
+    <string name="a0">공유 대상</string>
+    <string name="a1">%s와(과) 공유</string>
+    <string name="a2">접기</string>
+    <string name="hr">검색</string>
+    <string name="i7">999+</string>
+</resources>

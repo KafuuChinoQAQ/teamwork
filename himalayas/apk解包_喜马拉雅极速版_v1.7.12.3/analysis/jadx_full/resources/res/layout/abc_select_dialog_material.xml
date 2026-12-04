@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<view xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/select_dialog_listview"
+    android:scrollbars="vertical"
+    android:fadingEdge="none"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:cacheColorHint="@null"
+    android:divider="?attr/l6"
+    android:overScrollMode="ifContentScrolls"
+    android:textAlignment="viewStart"
+    app:paddingBottomNoButtons="@dimen/a5"
+    app:paddingTopNoTitle="@dimen/a6"
+    class="android.support.v7.app.AlertController$RecycleListView"
+    style="@style/ij"/>

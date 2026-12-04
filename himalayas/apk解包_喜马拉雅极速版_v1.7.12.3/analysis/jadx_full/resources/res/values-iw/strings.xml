@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">נווט לדף הבית</string>
+    <string name="b">נווט למעלה</string>
+    <string name="c">עוד אפשרויות</string>
+    <string name="d">בוצע</string>
+    <string name="e">ראה הכל</string>
+    <string name="f">בחר אפליקציה</string>
+    <string name="g">כבוי</string>
+    <string name="h">פועל</string>
+    <string name="u">חיפוש…</string>
+    <string name="v">מחק שאילתה</string>
+    <string name="w">שאילתת חיפוש</string>
+    <string name="x">חיפוש</string>
+    <string name="y">שלח שאילתה</string>
+    <string name="z">חיפוש קולי</string>
+    <string name="a0">שתף עם</string>
+    <string name="a1">שתף עם %s</string>
+    <string name="a2">כווץ</string>
+    <string name="hr">חיפוש</string>
+    <string name="i7">‎999+‎</string>
+</resources>

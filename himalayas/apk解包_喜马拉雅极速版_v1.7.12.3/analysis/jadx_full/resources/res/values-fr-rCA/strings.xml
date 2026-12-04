@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Revenir à l\'accueil</string>
+    <string name="b">Revenir en haut de la page</string>
+    <string name="c">Plus d\'options</string>
+    <string name="d">Terminé</string>
+    <string name="e">Voir toutes les chaînes</string>
+    <string name="f">Sélectionnez une application</string>
+    <string name="g">DÉSACTIVÉ</string>
+    <string name="h">ACTIVÉ</string>
+    <string name="u">Recherche en cours...</string>
+    <string name="v">Effacer la requête</string>
+    <string name="w">Requête de recherche</string>
+    <string name="x">Rechercher</string>
+    <string name="y">Envoyer la requête</string>
+    <string name="z">Recherche vocale</string>
+    <string name="a0">Partager</string>
+    <string name="a1">Partager avec %s</string>
+    <string name="a2">Réduire</string>
+    <string name="hr">Rechercher</string>
+    <string name="i7">&gt;999</string>
+</resources>

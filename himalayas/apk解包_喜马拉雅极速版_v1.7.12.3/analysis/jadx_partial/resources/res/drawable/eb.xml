@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <padding
+        android:left="10dp"
+        android:top="4dp"
+        android:right="10dp"
+        android:bottom="4dp"/>
+    <gradient
+        android:startColor="#fb825f"
+        android:endColor="#fd5b10"/>
+    <corners android:radius="50dp"/>
+</shape>

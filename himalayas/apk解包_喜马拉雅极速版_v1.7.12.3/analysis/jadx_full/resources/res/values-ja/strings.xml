@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">ホームへ移動</string>
+    <string name="b">上へ移動</string>
+    <string name="c">その他のオプション</string>
+    <string name="d">完了</string>
+    <string name="e">すべて表示</string>
+    <string name="f">アプリの選択</string>
+    <string name="g">OFF</string>
+    <string name="h">ON</string>
+    <string name="u">検索…</string>
+    <string name="v">検索キーワードを削除</string>
+    <string name="w">検索キーワード</string>
+    <string name="x">検索</string>
+    <string name="y">検索キーワードを送信</string>
+    <string name="z">音声検索</string>
+    <string name="a0">共有</string>
+    <string name="a1">%sと共有</string>
+    <string name="a2">折りたたむ</string>
+    <string name="hr">検索</string>
+    <string name="i7">999+</string>
+</resources>

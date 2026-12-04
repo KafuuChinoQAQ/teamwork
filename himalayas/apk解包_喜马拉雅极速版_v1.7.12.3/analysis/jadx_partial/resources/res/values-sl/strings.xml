@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Krmarjenje domov</string>
+    <string name="b">Krmarjenje navzgor</string>
+    <string name="c">Več možnosti</string>
+    <string name="d">Končano</string>
+    <string name="e">Pokaži vse</string>
+    <string name="f">Izbira aplikacije</string>
+    <string name="g">IZKLOPLJENO</string>
+    <string name="h">VKLOPLJENO</string>
+    <string name="u">Iskanje …</string>
+    <string name="v">Izbris poizvedbe</string>
+    <string name="w">Iskalna poizvedba</string>
+    <string name="x">Iskanje</string>
+    <string name="y">Pošiljanje poizvedbe</string>
+    <string name="z">Glasovno iskanje</string>
+    <string name="a0">Deljenje z</string>
+    <string name="a1">Deljenje z drugimi prek aplikacije %s</string>
+    <string name="a2">Strni</string>
+    <string name="hr">Iskanje</string>
+    <string name="i7">999+</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">होम पेज पर जाएं</string>
+    <string name="b">ऊपर जाएं</string>
+    <string name="c">ज़्यादा विकल्प</string>
+    <string name="d">हो गया</string>
+    <string name="e">सभी देखें</string>
+    <string name="f">कोई एप्‍लिकेशन चुनें</string>
+    <string name="g">बंद</string>
+    <string name="h">चालू</string>
+    <string name="u">खोजा जा रहा है…</string>
+    <string name="v">क्‍वेरी साफ़ करें</string>
+    <string name="w">सर्च क्वेरी</string>
+    <string name="x">सर्च करें</string>
+    <string name="y">क्वेरी सबमिट करें</string>
+    <string name="z">आवाज़ सर्च</string>
+    <string name="a0">इसके द्वारा साझा करें</string>
+    <string name="a1">%s के साथ साझा करें</string>
+    <string name="a2">छोटा करें</string>
+    <string name="hr">सर्च</string>
+    <string name="i7">999+</string>
+</resources>

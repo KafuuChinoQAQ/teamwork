@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Evə naviqasiya et</string>
+    <string name="b">Yuxarı get</string>
+    <string name="c">Digər variantlar</string>
+    <string name="d">Hazırdır</string>
+    <string name="e">Hamısına baxın</string>
+    <string name="f">Tətbiq seçin</string>
+    <string name="g">DEAKTİV</string>
+    <string name="h">AKTİV</string>
+    <string name="u">Axtarış...</string>
+    <string name="v">Sorğunu təmizlə</string>
+    <string name="w">Axtarış sorğusu</string>
+    <string name="x">Axtarış</string>
+    <string name="y">Sorğunu göndərin</string>
+    <string name="z">Səsli axtarış</string>
+    <string name="a0">Bununla paylaşın</string>
+    <string name="a1">%s ilə paylaşın</string>
+    <string name="a2">Yığışdırın</string>
+    <string name="hr">Axtarış</string>
+    <string name="i7">999+</string>
+</resources>

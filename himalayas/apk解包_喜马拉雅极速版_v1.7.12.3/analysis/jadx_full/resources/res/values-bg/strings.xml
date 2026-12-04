@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Придвижване към „Начало“</string>
+    <string name="b">Придвижване нагоре</string>
+    <string name="c">Още опции</string>
+    <string name="d">Готово</string>
+    <string name="e">Вижте всички</string>
+    <string name="f">Изберете приложение</string>
+    <string name="g">ИЗКЛ.</string>
+    <string name="h">ВКЛ.</string>
+    <string name="u">Търсете…</string>
+    <string name="v">Изчистване на заявката</string>
+    <string name="w">Заявка за търсене</string>
+    <string name="x">Търсене</string>
+    <string name="y">Изпращане на заявката</string>
+    <string name="z">Гласово търсене</string>
+    <string name="a0">Споделяне със:</string>
+    <string name="a1">Споделяне със: %s</string>
+    <string name="a2">Свиване</string>
+    <string name="hr">Търсене</string>
+    <string name="i7">999+</string>
+</resources>

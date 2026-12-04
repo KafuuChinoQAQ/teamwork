@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ai" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Menu">
+    </style>
+    <style name="as" parent="@android:style/TextAppearance.Material.Widget.Button.Inverse">
+    </style>
+    <style name="b2" parent="@style/l4">
+    </style>
+    <style name="b9" parent="@style/l5">
+    </style>
+    <style name="l4" parent="@style/l2">
+        <item name="b">?android:attr/actionBarItemBackground</item>
+        <item name="o">?android:attr/actionMenuTextAppearance</item>
+        <item name="p">?android:attr/actionMenuTextColor</item>
+        <item name="ek">@drawable/jp</item>
+        <item name="ow">?android:attr/ratingBarStyleIndicator</item>
+        <item name="ox">?android:attr/ratingBarStyleSmall</item>
+    </style>
+    <style name="l5" parent="@style/l3">
+        <item name="b">?android:attr/actionBarItemBackground</item>
+        <item name="o">?android:attr/actionMenuTextAppearance</item>
+        <item name="p">?android:attr/actionMenuTextColor</item>
+        <item name="ek">@drawable/jp</item>
+        <item name="ow">?android:attr/ratingBarStyleIndicator</item>
+        <item name="ox">?android:attr/ratingBarStyleSmall</item>
+    </style>
+    <style name="c8" parent="@android:style/Widget.Material.Button.Borderless.Colored">
+    </style>
+    <style name="c_" parent="@android:style/Widget.Material.Button.Colored">
+    </style>
+    <style name="d4" parent="@android:style/Widget.Material.RatingBar.Indicator">
+    </style>
+    <style name="d5" parent="@android:style/Widget.Material.RatingBar.Small">
+    </style>
+    <style name="da" parent="@android:style/Widget.Material.Spinner.Underlined">
+    </style>
+    <style name="dg" parent="@style/q">
+        <item name="bx">?android:attr/colorBackgroundFloating</item>
+    </style>
+</resources>

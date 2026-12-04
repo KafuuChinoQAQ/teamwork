@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">မူလနေရာကို သွားရန်</string>
+    <string name="b">အပေါ်သို့သွားရန်</string>
+    <string name="c">ပိုမိုရွေးချယ်စရာများ</string>
+    <string name="d">ပြီးဆုံးပါပြီ</string>
+    <string name="e">အားလုံးကို ကြည့်ရန်</string>
+    <string name="f">အက်ပ်တစ်ခုခုကို ရွေးချယ်ပါ</string>
+    <string name="g">ပိတ်</string>
+    <string name="h">ဖွင့်</string>
+    <string name="u">ရှာဖွေပါ...</string>
+    <string name="v">ရှာစရာ အချက်အလက်များ ဖယ်ရှားရန်</string>
+    <string name="w">ရှာစရာ အချက်အလက်နေရာ</string>
+    <string name="x">ရှာဖွေရန်</string>
+    <string name="y">ရှာဖွေစရာ အချက်အလက်ကို ပေးပို့ရန်</string>
+    <string name="z">အသံဖြင့် ရှာဖွေခြင်း</string>
+    <string name="a0">မျှဝေဖို့ ရွေးပါ</string>
+    <string name="a1">%s ဖြင့် မျှဝေရန်</string>
+    <string name="a2">ခေါက်ရန်</string>
+    <string name="hr">ရှာဖွေပါ</string>
+    <string name="i7">၉၉၉+</string>
+</resources>

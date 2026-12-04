@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Điều hướng về trang chủ</string>
+    <string name="b">Điều hướng lên trên</string>
+    <string name="c">Thêm tùy chọn</string>
+    <string name="d">Xong</string>
+    <string name="e">Xem tất cả</string>
+    <string name="f">Chọn một ứng dụng</string>
+    <string name="g">TẮT</string>
+    <string name="h">BẬT</string>
+    <string name="u">Tìm kiếm…</string>
+    <string name="v">Xóa truy vấn</string>
+    <string name="w">Tìm kiếm truy vấn</string>
+    <string name="x">Tìm kiếm</string>
+    <string name="y">Gửi truy vấn</string>
+    <string name="z">Tìm kiếm bằng giọng nói</string>
+    <string name="a0">Chia sẻ với</string>
+    <string name="a1">Chia sẻ với %s</string>
+    <string name="a2">Thu gọn</string>
+    <string name="hr">Tìm kiếm</string>
+    <string name="i7">999+</string>
+</resources>

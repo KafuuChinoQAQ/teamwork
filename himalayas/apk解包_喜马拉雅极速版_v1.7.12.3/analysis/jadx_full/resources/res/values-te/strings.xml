@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">హోమ్‌కు నావిగేట్ చేయండి</string>
+    <string name="b">పైకి నావిగేట్ చేయండి</string>
+    <string name="c">మరిన్ని ఎంపికలు</string>
+    <string name="d">పూర్తయింది</string>
+    <string name="e">అన్నీ చూడండి</string>
+    <string name="f">అనువర్తనాన్ని ఎంచుకోండి</string>
+    <string name="g">ఆఫ్ చేయి</string>
+    <string name="h">ఆన్ చేయి</string>
+    <string name="u">వెతుకు...</string>
+    <string name="v">ప్రశ్నను క్లియర్ చేయి</string>
+    <string name="w">ప్రశ్న శోధించండి</string>
+    <string name="x">వెతుకు</string>
+    <string name="y">ప్రశ్నని సమర్పించు</string>
+    <string name="z">వాయిస్ శోధన</string>
+    <string name="a0">వీరితో భాగస్వామ్యం చేయి</string>
+    <string name="a1">%sతో భాగస్వామ్యం చేయండి</string>
+    <string name="a2">కుదించండి</string>
+    <string name="hr">వెతుకు</string>
+    <string name="i7">999+</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Pārvietoties uz sākuma ekrānu</string>
+    <string name="b">Pārvietoties augšup</string>
+    <string name="c">Vairāk opciju</string>
+    <string name="d">Gatavs</string>
+    <string name="e">Skatīt visu</string>
+    <string name="f">Izvēlieties lietotni</string>
+    <string name="g">IZSLĒGTS</string>
+    <string name="h">IESLĒGTS</string>
+    <string name="u">Meklējiet…</string>
+    <string name="v">Notīrīt vaicājumu</string>
+    <string name="w">Meklēšanas vaicājums</string>
+    <string name="x">Meklēt</string>
+    <string name="y">Iesniegt vaicājumu</string>
+    <string name="z">Meklēšana ar balsi</string>
+    <string name="a0">Kopīgot ar:</string>
+    <string name="a1">Kopīgot ar lietojumprogrammu %s</string>
+    <string name="a2">Sakļaut</string>
+    <string name="hr">Meklēt</string>
+    <string name="i7">999+</string>
+</resources>

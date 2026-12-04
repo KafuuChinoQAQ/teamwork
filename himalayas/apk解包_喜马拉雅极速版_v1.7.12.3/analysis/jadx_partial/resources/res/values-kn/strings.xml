@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">ಮುಖಪುಟವನ್ನು ನ್ಯಾವಿಗೇಟ್ ಮಾಡಿ</string>
+    <string name="b">ಮೇಲಕ್ಕೆ ನ್ಯಾವಿಗೇಟ್ ಮಾಡಿ</string>
+    <string name="c">ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು</string>
+    <string name="d">ಮುಗಿದಿದೆ</string>
+    <string name="e">ಎಲ್ಲವನ್ನೂ ನೋಡಿ</string>
+    <string name="f">ಒಂದು ಅಪ್ಲಿಕೇಶನ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="g">ಆಫ್</string>
+    <string name="h">ಆನ್</string>
+    <string name="u">ಹುಡುಕಿ…</string>
+    <string name="v">ಪ್ರಶ್ನೆಯನ್ನು ತೆರವುಗೊಳಿಸು</string>
+    <string name="w">ಪ್ರಶ್ನೆಯನ್ನು ಹುಡುಕಿ</string>
+    <string name="x">ಹುಡುಕಿ</string>
+    <string name="y">ಪ್ರಶ್ನೆಯನ್ನು ಸಲ್ಲಿಸು</string>
+    <string name="z">ಧ್ವನಿ ಹುಡುಕಾಟ</string>
+    <string name="a0">ಇವರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="a1">%s ನೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="a2">ಸಂಕುಚಿಸು</string>
+    <string name="hr">ಹುಡುಕಿ</string>
+    <string name="i7">999+</string>
+</resources>

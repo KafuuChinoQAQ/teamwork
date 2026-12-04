@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Navigeer tuis</string>
+    <string name="b">Navigeer op</string>
+    <string name="c">Nog opsies</string>
+    <string name="d">Klaar</string>
+    <string name="e">Sien alles</string>
+    <string name="f">Kies \'n program</string>
+    <string name="g">AF</string>
+    <string name="h">AAN</string>
+    <string name="u">Soek …</string>
+    <string name="v">Vee navraag uit</string>
+    <string name="w">Soeknavraag</string>
+    <string name="x">Soek</string>
+    <string name="y">Dien navraag in</string>
+    <string name="z">Stemsoektog</string>
+    <string name="a0">Deel met</string>
+    <string name="a1">Deel met %s</string>
+    <string name="a2">Vou in</string>
+    <string name="hr">Soek</string>
+    <string name="i7">999+</string>
+</resources>

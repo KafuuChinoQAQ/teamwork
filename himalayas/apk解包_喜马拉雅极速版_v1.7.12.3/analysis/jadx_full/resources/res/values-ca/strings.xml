@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Navega a la pàgina d\'inici</string>
+    <string name="b">Navega cap a dalt</string>
+    <string name="c">Més opcions</string>
+    <string name="d">Fet</string>
+    <string name="e">Mostra\'ls tots</string>
+    <string name="f">Selecciona una aplicació</string>
+    <string name="g">DESACTIVAT</string>
+    <string name="h">ACTIVAT</string>
+    <string name="u">Cerca...</string>
+    <string name="v">Esborra la consulta</string>
+    <string name="w">Consulta de cerca</string>
+    <string name="x">Cerca</string>
+    <string name="y">Envia la consulta</string>
+    <string name="z">Cerca per veu</string>
+    <string name="a0">Comparteix amb</string>
+    <string name="a1">Comparteix amb %s</string>
+    <string name="a2">Replega</string>
+    <string name="hr">Cerca</string>
+    <string name="i7">+999</string>
+</resources>

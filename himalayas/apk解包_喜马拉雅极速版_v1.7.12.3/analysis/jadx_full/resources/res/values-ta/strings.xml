@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">முகப்பிற்கு வழிசெலுத்து</string>
+    <string name="b">மேலே வழிசெலுத்து</string>
+    <string name="c">மேலும் விருப்பங்கள்</string>
+    <string name="d">முடிந்தது</string>
+    <string name="e">எல்லாம் காட்டு</string>
+    <string name="f">பயன்பாட்டைத் தேர்வுசெய்க</string>
+    <string name="g">ஆஃப்</string>
+    <string name="h">ஆன்</string>
+    <string name="u">தேடு...</string>
+    <string name="v">வினவலை அழி</string>
+    <string name="w">தேடல் வினவல்</string>
+    <string name="x">தேடு</string>
+    <string name="y">வினவலைச் சமர்ப்பி</string>
+    <string name="z">குரல் தேடல்</string>
+    <string name="a0">இதனுடன் பகிர்</string>
+    <string name="a1">%s மூலம் பகிர்</string>
+    <string name="a2">சுருக்கு</string>
+    <string name="hr">தேடு</string>
+    <string name="i7">999+</string>
+</resources>

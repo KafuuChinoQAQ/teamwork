@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="13sp"
+    android:textColor="@color/gp"
+    android:ellipsize="end"
+    android:gravity="left"
+    android:id="@+id/search_item_search_hot_title"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="20dp"
+    android:maxLines="1"
+    android:maxEms="8"
+    android:drawablePadding="7dp"/>

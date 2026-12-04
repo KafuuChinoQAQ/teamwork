@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Ուղղվել տուն</string>
+    <string name="b">Ուղղվել վերև</string>
+    <string name="c">Այլ ընտրանքներ</string>
+    <string name="d">Պատրաստ է</string>
+    <string name="e">Տեսնել բոլորը</string>
+    <string name="f">Ընտրել ծրագիր</string>
+    <string name="g">ԱՆՋԱՏՎԱԾ</string>
+    <string name="h">ՄԻԱՑՎԱԾ</string>
+    <string name="u">Որոնում...</string>
+    <string name="v">Մաքրել հարցումը</string>
+    <string name="w">Որոնման հարցում</string>
+    <string name="x">Որոնել</string>
+    <string name="y">Ուղարկել հարցումը</string>
+    <string name="z">Ձայնային որոնում</string>
+    <string name="a0">Կիսվել</string>
+    <string name="a1">Ուղարկել %s-ին</string>
+    <string name="a2">Թաքցնել</string>
+    <string name="hr">Որոնել</string>
+    <string name="i7">999+</string>
+</resources>

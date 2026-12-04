@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">转到主屏幕</string>
+    <string name="b">转到上一层级</string>
+    <string name="c">更多选项</string>
+    <string name="d">完成</string>
+    <string name="e">查看全部</string>
+    <string name="f">选择应用</string>
+    <string name="g">关闭</string>
+    <string name="h">开启</string>
+    <string name="u">搜索…</string>
+    <string name="v">清除查询</string>
+    <string name="w">搜索查询</string>
+    <string name="x">搜索</string>
+    <string name="y">提交查询</string>
+    <string name="z">语音搜索</string>
+    <string name="a0">分享方式</string>
+    <string name="a1">使用%s分享</string>
+    <string name="a2">收起</string>
+    <string name="b2">喜马拉雅极速版</string>
+    <string name="hr">搜索</string>
+    <string name="i7">999+</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_ll_fra_content"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/main_listenNoteList_title"
+        android:background="@drawable/gc"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dz"
+        app:layout_constraintLeft_toLeftOf="0"
+        app:layout_constraintRight_toRightOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+    <com.ximalaya.ting.android.framework.view.refreshload.RefreshLoadMoreListView
+        android:id="@+id/main_listenNote_listView"
+        android:paddingBottom="150dp"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:layout_below="@+id/main_listenNoteList_title"
+        android:overScrollMode="always"
+        app:ptrDrawable="@drawable/mz"
+        app:ptrHeaderTextColor="@color/f7"
+        app:ptrShowIndicator="false"/>
+</RelativeLayout>

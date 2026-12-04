@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="a">24dp</dimen>
+    <dimen name="b">80dp</dimen>
+    <dimen name="c">64dp</dimen>
+    <dimen name="d">8dp</dimen>
+    <dimen name="e">8dp</dimen>
+    <dimen name="x">580dp</dimen>
+    <dimen name="b8">16dp</dimen>
+    <dimen name="b_">20dp</dimen>
+    <dimen name="ci">320dp</dimen>
+    <dimen name="cl">0dp</dimen>
+    <dimen name="cm">2dp</dimen>
+    <dimen name="co">24dp</dimen>
+    <dimen name="cp">576dp</dimen>
+    <dimen name="cq">320dp</dimen>
+    <dimen name="ct">@dimen/cs</dimen>
+    <dimen name="cw">160dp</dimen>
+    <dimen name="d4">2dp</dimen>
+</resources>

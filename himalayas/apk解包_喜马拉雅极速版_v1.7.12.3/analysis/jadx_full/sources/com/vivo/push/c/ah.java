@@ -1,0 +1,105 @@
+package com.vivo.push.c;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class ah {
+    public static com.vivo.push.v a(com.vivo.push.y yVar) {
+        int iB = yVar.b();
+        if (iB != 20) {
+            switch (iB) {
+                case 0:
+                    break;
+                case 1:
+                    return new ab(yVar);
+                case 2:
+                    return new h(yVar);
+                case 3:
+                    return new o(yVar);
+                case 4:
+                    return new q(yVar);
+                case 5:
+                    return new s(yVar);
+                case 6:
+                    return new y(yVar);
+                case 7:
+                    return new m(yVar);
+                case 8:
+                    return new k(yVar);
+                case 9:
+                    return new g(yVar);
+                case 10:
+                    return new d(yVar);
+                case 11:
+                    return new ae(yVar);
+                case 12:
+                    return new f(yVar);
+                default:
+                    switch (iB) {
+                        case 100:
+                            return new b(yVar);
+                        case 101:
+                            return new c(yVar);
+                        default:
+                            switch (iB) {
+                                case 2000:
+                                case 2001:
+                                case 2002:
+                                case 2003:
+                                case 2004:
+                                case 2005:
+                                case 2008:
+                                case 2009:
+                                case 2010:
+                                case 2011:
+                                case 2012:
+                                case 2013:
+                                case 2014:
+                                    break;
+                                case 2006:
+                                    return new a(yVar);
+                                case 2007:
+                                    return new aj(yVar);
+                                default:
+                                    return null;
+                            }
+                            break;
+                    }
+                    break;
+            }
+            return new ai(yVar);
+        }
+        return new ag(yVar);
+    }
+
+    public static aa b(com.vivo.push.y yVar) {
+        int iB = yVar.b();
+        if (iB != 20) {
+            switch (iB) {
+                case 1:
+                    return new ab(yVar);
+                case 2:
+                    return new h(yVar);
+                case 3:
+                    return new o(yVar);
+                case 4:
+                    return new q(yVar);
+                case 5:
+                    return new s(yVar);
+                case 6:
+                    return new y(yVar);
+                case 7:
+                    return new m(yVar);
+                case 8:
+                    return new k(yVar);
+                case 9:
+                    return new g(yVar);
+                case 10:
+                    return new d(yVar);
+                case 11:
+                    return new ae(yVar);
+                default:
+                    return null;
+            }
+        }
+        return new ag(yVar);
+    }
+}

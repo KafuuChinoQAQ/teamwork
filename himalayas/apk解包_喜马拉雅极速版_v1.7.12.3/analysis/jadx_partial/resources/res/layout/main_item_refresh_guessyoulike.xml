@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_rl_root_container"
+    android:paddingTop="20dp"
+    android:paddingBottom="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/main_refresh_lay"
+        android:background="@drawable/fh"
+        android:layout_width="76dp"
+        android:layout_height="28dp"
+        android:layout_centerHorizontal="true">
+        <TextView
+            android:textSize="12sp"
+            android:textColor="#e83f46"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="换一批"/>
+        <ImageView
+            android:id="@+id/main_iv"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginLeft="3dp"
+            android:src="@drawable/vp"
+            android:scaleType="fitXY"
+            android:contentDescription="@string/fg"/>
+    </LinearLayout>
+</RelativeLayout>

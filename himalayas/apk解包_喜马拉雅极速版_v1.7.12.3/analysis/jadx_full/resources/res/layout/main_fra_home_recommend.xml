@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ptr="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.ximalaya.ting.android.framework.view.refreshload.RefreshLoadMoreListView
+        android:id="@+id/main_listview"
+        android:paddingBottom="@dimen/dm"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:listSelector="@color/f8"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:overScrollMode="always"
+        ptr:ptrHeaderBackground="#e83f46"
+        ptr:ptrHeaderTextColor="#ffffff"
+        ptr:ptrShowIndicator="false"
+        skin:enable="true"/>
+</FrameLayout>

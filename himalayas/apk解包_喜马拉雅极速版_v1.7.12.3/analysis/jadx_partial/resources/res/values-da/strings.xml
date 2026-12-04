@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Naviger hjem</string>
+    <string name="b">Naviger op</string>
+    <string name="c">Flere muligheder</string>
+    <string name="d">Luk</string>
+    <string name="e">Se alle</string>
+    <string name="f">Vælg en app</string>
+    <string name="g">FRA</string>
+    <string name="h">TIL</string>
+    <string name="u">Søg…</string>
+    <string name="v">Ryd forespørgslen</string>
+    <string name="w">Søgeforespørgsel</string>
+    <string name="x">Søg</string>
+    <string name="y">Indsend forespørgslen</string>
+    <string name="z">Talesøgning</string>
+    <string name="a0">Del med</string>
+    <string name="a1">Del med %s</string>
+    <string name="a2">Skjul</string>
+    <string name="hr">Søg</string>
+    <string name="i7">999+</string>
+</resources>

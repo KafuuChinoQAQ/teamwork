@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <com.ximalaya.ting.android.framework.view.image.RoundImageView
+            android:id="@+id/main_iv_album_cover"
+            android:layout_width="94dp"
+            android:layout_height="94dp"
+            android:src="@drawable/mr"
+            app:corner_radius="4dp"/>
+        <TextView
+            android:textSize="10sp"
+            android:textColor="@color/f9"
+            android:layout_gravity="start|bottom"
+            android:id="@+id/main_tv_history_process"
+            android:background="@drawable/eh"
+            android:paddingLeft="3dp"
+            android:paddingRight="3dp"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            android:layout_marginBottom="4dp"/>
+    </FrameLayout>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/c0"
+        android:id="@+id/main_tv_album_title"
+        android:paddingTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:lines="2"/>
+</LinearLayout>

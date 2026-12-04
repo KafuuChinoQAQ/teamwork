@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/context_ll"
+        android:background="@drawable/b0"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="20dp">
+        <TextView
+            android:textSize="15sp"
+            android:textColor="@color/bi"
+            android:gravity="center"
+            android:id="@+id/title_tv"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="请选择需要的操作"/>
+        <View
+            android:background="@color/bk"
+            android:layout_width="match_parent"
+            android:layout_height="1px"/>
+        <ListView
+            android:id="@+id/listview"
+            android:paddingBottom="3dp"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:scrollbars="none"
+            android:fadingEdge="none"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:cacheColorHint="@color/br"
+            android:divider="@color/bk"
+            android:dividerHeight="1px"/>
+    </LinearLayout>
+</FrameLayout>

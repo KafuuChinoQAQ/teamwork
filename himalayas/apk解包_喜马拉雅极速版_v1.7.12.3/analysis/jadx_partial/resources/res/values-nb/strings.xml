@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Gå til startsiden</string>
+    <string name="b">Gå opp</string>
+    <string name="c">Flere alternativer</string>
+    <string name="d">Ferdig</string>
+    <string name="e">Se alle</string>
+    <string name="f">Velg en app</string>
+    <string name="g">AV</string>
+    <string name="h">PÅ</string>
+    <string name="u">Søk …</string>
+    <string name="v">Slett søket</string>
+    <string name="w">Søkeord</string>
+    <string name="x">Søk</string>
+    <string name="y">Utfør søket</string>
+    <string name="z">Talesøk</string>
+    <string name="a0">Del med</string>
+    <string name="a1">Del med %s</string>
+    <string name="a2">Skjul</string>
+    <string name="hr">Søk</string>
+    <string name="i7">999+</string>
+</resources>

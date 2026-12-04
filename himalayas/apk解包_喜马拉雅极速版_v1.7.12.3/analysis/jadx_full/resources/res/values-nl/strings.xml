@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Navigeren naar startpositie</string>
+    <string name="b">Omhoog navigeren</string>
+    <string name="c">Meer opties</string>
+    <string name="d">Gereed</string>
+    <string name="e">Alles weergeven</string>
+    <string name="f">Een app selecteren</string>
+    <string name="g">UIT</string>
+    <string name="h">AAN</string>
+    <string name="u">Zoeken…</string>
+    <string name="v">Zoekopdracht wissen</string>
+    <string name="w">Zoekopdracht</string>
+    <string name="x">Zoeken</string>
+    <string name="y">Zoekopdracht verzenden</string>
+    <string name="z">Gesproken zoekopdracht</string>
+    <string name="a0">Delen met</string>
+    <string name="a1">Delen met %s</string>
+    <string name="a2">Samenvouwen</string>
+    <string name="hr">Zoeken</string>
+    <string name="i7">999+</string>
+</resources>

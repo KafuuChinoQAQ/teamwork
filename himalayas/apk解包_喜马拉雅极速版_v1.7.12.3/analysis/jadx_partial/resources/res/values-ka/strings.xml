@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">მთავარზე ნავიგაცია</string>
+    <string name="b">ზემოთ ნავიგაცია</string>
+    <string name="c">მეტი ვარიანტები</string>
+    <string name="d">დასრულდა</string>
+    <string name="e">ყველას ნახვა</string>
+    <string name="f">აპის არჩევა</string>
+    <string name="g">გამორთულია</string>
+    <string name="h">ჩართულია</string>
+    <string name="u">ძიება...</string>
+    <string name="v">მოთხოვნის გასუფთავება</string>
+    <string name="w">ძიების მოთხოვნა</string>
+    <string name="x">ძიება</string>
+    <string name="y">მოთხოვნის გადაგზავნა</string>
+    <string name="z">ხმოვანი ძიება</string>
+    <string name="a0">გაზიარება:</string>
+    <string name="a1">გაუზიარეთ %s-ს</string>
+    <string name="a2">აკეცვა</string>
+    <string name="hr">ძიება</string>
+    <string name="i7">999+</string>
+</resources>

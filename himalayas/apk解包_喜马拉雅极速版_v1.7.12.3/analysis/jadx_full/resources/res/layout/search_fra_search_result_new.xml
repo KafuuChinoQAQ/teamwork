@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ximalaya.ting.lite.view.StickyNavLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:psts="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/search_search_result_sticky_nav"
+    android:background="@null"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/search_id_stickynavlayout_topview"
+        layout="@layout/search_search_data_head_view"/>
+    <com.ximalaya.ting.lite.view.SearchPagerSlidingTabStrip
+        android:textSize="16sp"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/search_id_stickynavlayout_indicator"
+        android:background="@null"
+        android:fadingEdge="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        psts:pstsActivateTabTextBold="true"
+        psts:pstsActivateTextColor="@color/g9"
+        psts:pstsDeactivateTextColor="@color/gb"
+        psts:pstsIndicatorColor="@color/cc"
+        psts:pstsShouldExpand="false"
+        psts:pstsSmoothScroll="false"
+        psts:pstsTabPaddingLeftRight="20dp"
+        psts:pstsTabSwitch="false"
+        style="@style/jo"/>
+    <com.ximalaya.ting.android.host.view.other.MyViewPager
+        android:id="@+id/search_id_stickynavlayout_content"
+        android:background="@null"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</com.ximalaya.ting.lite.view.StickyNavLayout>

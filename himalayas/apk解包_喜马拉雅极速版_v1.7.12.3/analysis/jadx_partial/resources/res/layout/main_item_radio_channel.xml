@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:id="@+id/main_rl_radio_channel"
+        android:background="#aaaaaa"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/main_btn_play_radio"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/z3"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"/>
+        <TextView
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/di"
+            android:id="@+id/main_tv_channel_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:textColor="@color/ck"
+            android:ellipsize="end"
+            android:id="@+id/main_tv_channel_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:lines="1"
+            android:layout_toLeftOf="@+id/main_btn_play_radio"
+            android:layout_below="@+id/main_tv_channel_name"/>
+    </RelativeLayout>
+</FrameLayout>

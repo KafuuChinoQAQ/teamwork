@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Przejdź do strony głównej</string>
+    <string name="b">Przejdź wyżej</string>
+    <string name="c">Więcej opcji</string>
+    <string name="d">Gotowe</string>
+    <string name="e">Zobacz wszystkie</string>
+    <string name="f">Wybierz aplikację</string>
+    <string name="g">WYŁ.</string>
+    <string name="h">WŁ.</string>
+    <string name="u">Szukaj…</string>
+    <string name="v">Wyczyść zapytanie</string>
+    <string name="w">Wyszukiwane hasło</string>
+    <string name="x">Szukaj</string>
+    <string name="y">Wyślij zapytanie</string>
+    <string name="z">Wyszukiwanie głosowe</string>
+    <string name="a0">Udostępnij dla</string>
+    <string name="a1">Udostępnij przez: %s</string>
+    <string name="a2">Zwiń</string>
+    <string name="hr">Szukaj</string>
+    <string name="i7">999+</string>
+</resources>
